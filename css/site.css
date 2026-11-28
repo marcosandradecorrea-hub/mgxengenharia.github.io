@@ -28,14 +28,14 @@
 html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
 body{
   margin:0;
-  font-family:'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  font-family:'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
   background:var(--paper); color:var(--text);
   font-size:16.5px; line-height:1.65; -webkit-font-smoothing:antialiased;
 }
 img{max-width:100%; display:block}
 a{color:inherit}
 
-h1,h2,h3,h4{font-family:'Space Grotesk','Inter',sans-serif; line-height:1.15; letter-spacing:-.02em; margin:0}
+h1,h2,h3,h4{font-family:'Archivo','IBM Plex Sans',sans-serif; line-height:1.15; letter-spacing:-.02em; margin:0}
 h2{font-size:clamp(27px,3.6vw,40px); font-weight:600}
 h3{font-size:18.5px; font-weight:600; letter-spacing:-.005em}
 h4{font-size:16px; font-weight:600}
@@ -56,7 +56,7 @@ h4{font-size:16px; font-weight:600}
 .brand{display:flex; align-items:center; gap:11px; text-decoration:none; flex-shrink:0}
 .brand img{height:32px; width:auto}
 .brand-txt{display:flex; flex-direction:column; line-height:1.08}
-.brand-txt b{font-family:'Space Grotesk',sans-serif; font-size:16.5px; font-weight:600; color:#fff}
+.brand-txt b{font-family:'Archivo',sans-serif; font-size:16.5px; font-weight:600; color:#fff}
 .brand-txt span{font-size:9px; letter-spacing:.17em; text-transform:uppercase; color:var(--brand); font-weight:600}
 
 .nav{display:flex; align-items:center; gap:2px}
@@ -110,7 +110,7 @@ h4{font-size:16px; font-weight:600}
 .lead{font-size:clamp(16.5px,1.8vw,19px); color:var(--muted-dark); margin:20px 0 0; max-width:60ch}
 
 .cta-row{display:flex; flex-wrap:wrap; gap:12px; margin-top:30px}
-.btn{display:inline-flex; align-items:center; justify-content:center; gap:9px; padding:14px 26px; border-radius:var(--r); text-decoration:none; font-weight:600; font-size:15.5px; border:1px solid transparent; cursor:pointer; transition:transform .16s,background .18s,border-color .18s; font-family:'Inter',sans-serif}
+.btn{display:inline-flex; align-items:center; justify-content:center; gap:9px; padding:14px 26px; border-radius:var(--r); text-decoration:none; font-weight:600; font-size:15.5px; border:1px solid transparent; cursor:pointer; transition:transform .16s,background .18s,border-color .18s; font-family:'IBM Plex Sans',sans-serif}
 .btn.primary{background:var(--brand); color:var(--ink); font-weight:700}
 .btn.primary:hover{background:var(--brand-hi); transform:translateY(-2px)}
 .btn.ghost{border-color:rgba(255,255,255,.24); color:#fff}
@@ -139,7 +139,7 @@ h4{font-size:16px; font-weight:600}
 .credbar{margin-top:clamp(32px,4.5vw,52px); border-top:1px solid rgba(255,255,255,.12); display:grid; grid-template-columns:repeat(4,1fr)}
 .cred{padding:24px 22px 28px; border-right:1px solid rgba(255,255,255,.12)}
 .cred:last-child{border-right:0}
-.cred b{display:block; font-family:'Space Grotesk',sans-serif; font-size:21px; font-weight:600; color:var(--brand); margin-bottom:4px; letter-spacing:-.01em}
+.cred b{display:block; font-family:'Archivo',sans-serif; font-size:21px; font-weight:600; color:var(--brand); margin-bottom:4px; letter-spacing:-.01em}
 .cred span{font-size:13.5px; color:var(--muted-dark); line-height:1.45; display:block}
 
 /* ---------------- Serviços ---------------- */
@@ -161,7 +161,7 @@ h4{font-size:16px; font-weight:600}
 .sector{background:var(--surface); padding:26px 24px; transition:background .2s}
 .sector:hover{background:#FFFDF6}
 .sector .ico{font-size:22px; margin-bottom:12px; display:block}
-.sector b{display:block; font-family:'Space Grotesk',sans-serif; font-size:16.5px; font-weight:600; margin-bottom:6px}
+.sector b{display:block; font-family:'Archivo',sans-serif; font-size:16.5px; font-weight:600; margin-bottom:6px}
 .sector span{font-size:14px; color:var(--muted); line-height:1.55}
 
 /* ---------------- Painéis ---------------- */
@@ -189,7 +189,7 @@ h4{font-size:16px; font-weight:600}
 .steps.four{grid-template-columns:repeat(4,1fr)}
 .step{background:var(--surface); border:1px solid var(--line); border-radius:var(--r); padding:22px}
 .dark .step{background:rgba(255,255,255,.04); border-color:rgba(255,255,255,.11)}
-.num{width:32px; height:32px; border-radius:7px; display:grid; place-items:center; background:rgba(255,217,102,.22); color:var(--brand-deep); font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:14.5px; margin-bottom:13px}
+.num{width:32px; height:32px; border-radius:7px; display:grid; place-items:center; background:rgba(255,217,102,.22); color:var(--brand-deep); font-family:'Archivo',sans-serif; font-weight:700; font-size:14.5px; margin-bottom:13px}
 .dark .num{background:rgba(255,217,102,.14); color:var(--brand)}
 .step h4{margin:0 0 6px}
 .step p{margin:0; font-size:14px; color:var(--muted); line-height:1.55}
@@ -205,7 +205,7 @@ h4{font-size:16px; font-weight:600}
 
 .benefits{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.12); border-radius:var(--r-lg); overflow:hidden}
 .benefit{background:var(--ink); padding:24px}
-.benefit b{display:block; font-family:'Space Grotesk',sans-serif; font-size:16px; font-weight:600; color:#fff; margin-bottom:6px}
+.benefit b{display:block; font-family:'Archivo',sans-serif; font-size:16px; font-weight:600; color:#fff; margin-bottom:6px}
 .benefit span{font-size:14px; color:var(--muted-dark); line-height:1.55}
 
 .meta{display:flex; flex-wrap:wrap; gap:7px; margin-top:15px}
@@ -398,7 +398,7 @@ footer{background:#141414; color:rgba(255,255,255,.62); padding:48px 0 28px; bor
 .shot .shot-img.fit img{object-fit:contain; padding:8px}
 .shot:hover .shot-img img{transform:scale(1.03)}
 .shot figcaption{padding:14px 16px 16px; font-size:14px; color:var(--muted); line-height:1.5}
-.shot figcaption b{display:block; color:var(--text); font-family:'Space Grotesk',sans-serif; font-size:16px; font-weight:600; margin-bottom:3px}
+.shot figcaption b{display:block; color:var(--text); font-family:'Archivo',sans-serif; font-size:16px; font-weight:600; margin-bottom:3px}
 .dark .shot figcaption{color:var(--muted-dark)}
 .dark .shot figcaption b{color:#fff}
 .shot .num{margin:0 0 8px}
@@ -440,7 +440,7 @@ footer{background:#141414; color:rgba(255,255,255,.62); padding:48px 0 28px; bor
 .faq{display:grid; gap:10px; max-width:860px}
 .faq details{background:var(--surface); border:1px solid var(--line); border-radius:var(--r); padding:0 20px}
 .faq details[open]{border-color:var(--brand-deep)}
-.faq summary{cursor:pointer; list-style:none; padding:17px 0; font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:17px; display:flex; justify-content:space-between; gap:14px}
+.faq summary{cursor:pointer; list-style:none; padding:17px 0; font-family:'Archivo',sans-serif; font-weight:600; font-size:17px; display:flex; justify-content:space-between; gap:14px}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"+"; color:var(--brand-deep); font-size:22px; line-height:1}
 .faq details[open] summary::after{content:"\2212"}
@@ -464,95 +464,176 @@ footer{background:#141414; color:rgba(255,255,255,.62); padding:48px 0 28px; bor
   .rating .sep{display:none}
 }
 
-/* ---------------- Topo novo: modelo BIM + painel de camadas (28/11/2026) ---------------- */
-.hero-bim{padding-top:clamp(40px,6vw,76px); padding-bottom:0}
-.hero-bim .hero-grid{grid-template-columns:1fr 1.05fr; align-items:center}
-.hero-bim h1{font-size:clamp(32px,4.1vw,52px)}
-.hero-bim .lead{max-width:600px}
-.confia{list-style:none; margin:20px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:8px 20px; font-size:14px; color:#D6D6D2}
-.confia li{display:flex; align-items:center; gap:8px}
-.confia li::before{content:""; width:14px; height:8px; border-left:2px solid var(--brand); border-bottom:2px solid var(--brand); transform:rotate(-45deg) translateY(-2px); flex:none}
-
-.modelo{margin:0; border:1px solid rgba(255,255,255,.14); border-radius:var(--r-lg); overflow:hidden; background:#1E1E1E; box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
-.modelo-bar{display:flex; align-items:center; gap:12px; padding:9px 14px; font-size:12px; color:#B9B9B5; background:#262626; border-bottom:1px solid rgba(255,255,255,.1)}
-.mb-dots{display:flex; gap:6px}
-.mb-dots i{width:9px; height:9px; border-radius:50%; background:#444}
-.mb-dots i:first-child{background:var(--brand)}
-.modelo-tela{position:relative; aspect-ratio:4/3; background:#EEF0F2}
-.modelo-tela picture,.modelo-img{display:block; width:100%; height:100%}
-.modelo-img{object-fit:cover}
-.modelo-video{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0; transition:opacity .6s}
-.modelo-video.on{opacity:1}
-
-/* painel de camadas no estilo do Revit, sincronizado com o loop de 10 s */
-.camadas{position:absolute; left:14px; bottom:14px; background:rgba(20,20,20,.9); border:1px solid rgba(255,255,255,.14); border-radius:6px; padding:10px 14px 11px; min-width:210px; color:#fff; font-size:13px; backdrop-filter:blur(4px)}
-.camadas-tit{font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color:#B9B9B5; font-weight:700; margin-bottom:6px; padding-bottom:6px; border-bottom:1px solid rgba(255,255,255,.12)}
-.camadas ul{list-style:none; margin:0; padding:0; display:grid; gap:5px}
-.camadas li{display:flex; align-items:center; gap:9px; line-height:1.3}
-.camadas .cx{width:13px; height:13px; border:1.5px solid var(--c,#fff); border-radius:2px; position:relative; flex:none}
-.camadas .cx::after{content:""; position:absolute; inset:2px; background:var(--c,#fff); border-radius:1px}
-.camadas .tudo{margin-top:3px; padding-top:7px; border-top:1px solid rgba(255,255,255,.12); font-weight:600; color:var(--brand); --c:var(--brand)}
-.camadas.run li{animation:10s linear infinite}
-.camadas.run .cx::after{animation:10s linear infinite}
-/* tempos: Estrutura 0 s, Hidro 3 s, Elétrica 4,5 s, Incêndio 6 s, Tudo 7,5 s; apaga em 9,3 s */
-.camadas.run .c1{animation-name:cl1} .camadas.run .c1 .cx::after{animation-name:cx1}
-.camadas.run .c2{animation-name:cl2} .camadas.run .c2 .cx::after{animation-name:cx2}
-.camadas.run .c3{animation-name:cl3} .camadas.run .c3 .cx::after{animation-name:cx3}
-.camadas.run .c4{animation-name:cl4} .camadas.run .c4 .cx::after{animation-name:cx4}
-.camadas.run .c5{animation-name:cl5} .camadas.run .c5 .cx::after{animation-name:cx5}
-@keyframes cl1{0%,93%{opacity:1} 95%,100%{opacity:.55}}
-@keyframes cl2{0%,29.9%{opacity:.55} 30%,93%{opacity:1} 95%,100%{opacity:.55}}
-@keyframes cl3{0%,44.9%{opacity:.55} 45%,93%{opacity:1} 95%,100%{opacity:.55}}
-@keyframes cl4{0%,59.9%{opacity:.55} 60%,93%{opacity:1} 95%,100%{opacity:.55}}
-@keyframes cl5{0%,74.9%{opacity:.55} 75%,93%{opacity:1} 95%,100%{opacity:.55}}
-@keyframes cx1{0%{transform:scale(0)} 3%,93%{transform:scale(1)} 95%,100%{transform:scale(0)}}
-@keyframes cx2{0%,30%{transform:scale(0)} 33%,93%{transform:scale(1)} 95%,100%{transform:scale(0)}}
-@keyframes cx3{0%,45%{transform:scale(0)} 48%,93%{transform:scale(1)} 95%,100%{transform:scale(0)}}
-@keyframes cx4{0%,60%{transform:scale(0)} 63%,93%{transform:scale(1)} 95%,100%{transform:scale(0)}}
-@keyframes cx5{0%,75%{transform:scale(0)} 78%,93%{transform:scale(1)} 95%,100%{transform:scale(0)}}
-@media (prefers-reduced-motion:reduce){
-  .camadas.run li,.camadas.run .cx::after{animation:none}
+/* ---------------- Topo novo: modelo BIM + sistema visual 2 (28/11/2026, 2ª versão) ----------------
+   Pedido do Marcos: tirar a "cara de site gerado" e deixar com acabamento de escritório de engenharia.
+   - cores do padrão novo (#141414 / #FFC107); títulos em Archivo (próxima da Arial Black do timbrado), texto em IBM Plex Sans
+   - sem grade de fundo, sem pílula com ponto brilhante, sem rótulo em caixa alta antes de cada título
+   - cantos retos (2 px), sem sombra, sem "pulo" no hover, menos cartões: listas com filete, grade assimétrica */
+:root{
+  --brand:#FFC107; --brand-hi:#FFD54F; --brand-deep:#7A5800;
+  --ink:#141414; --ink-2:#1B1B1B; --ink-line:#2E2E2E;
+  --paper:#F5F4F1; --line:#DEDCD6; --line-2:#C9C6BF;
+  --text:#1A1A1A; --muted:#5E5E59; --muted-dark:#A3A39E;
+  --r:2px; --r-lg:2px; --maxw:1180px;
+  --f-tit:'Archivo','Arial Black',Arial,sans-serif;
+  --f-txt:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
 }
+body{font-family:var(--f-txt); font-size:16.5px; line-height:1.62}
+h1,h2,h3,h4,.brand-txt b,.cred b,.sector b,.shot figcaption b,.faq summary,.passo-n{font-family:var(--f-tit)}
+h1,h2{font-weight:800; letter-spacing:-.022em}
+h2{font-size:clamp(27px,3.1vw,38px); line-height:1.12}
+h3{font-weight:700; letter-spacing:-.01em}
+.dark::before{display:none}
+.dark{background:var(--ink)}
+.topbar{background:rgba(20,20,20,.97); backdrop-filter:none; -webkit-backdrop-filter:none}
+.brand-txt span{letter-spacing:.08em}
 
-/* passos numerados */
-.passos{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4,1fr); gap:16px; counter-reset:none}
-.passo{position:relative; background:var(--surface); border:1px solid var(--line); border-top:3px solid var(--brand); border-radius:var(--r); padding:22px 22px 24px; overflow:hidden}
-.passo-n{display:block; font-family:'Space Grotesk',sans-serif; font-size:44px; font-weight:700; line-height:1; color:var(--brand-deep); letter-spacing:-.03em; margin-bottom:14px}
-.passo h3{font-size:18px; margin-bottom:6px}
-.passo p{margin:0; font-size:14.5px; color:var(--muted); line-height:1.55}
+/* rótulo de seção: discreto, sem caixa alta e sem traço */
+.eyebrow{font-size:14px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--muted); margin-bottom:10px}
+.eyebrow::before{display:none}
+.dark .eyebrow{color:var(--muted-dark)}
+.section-title{max-width:720px}
+.kicker{border:0; background:none; padding:0; border-radius:0; font-size:14px; font-weight:500; color:var(--muted-dark); gap:0}
+.kicker .dot{display:none}
 
-/* cartões de projeto com o porte */
-.projs{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
-.proj{background:var(--surface); border:1px solid var(--line); border-radius:var(--r-lg); overflow:hidden; display:flex; flex-direction:column}
-.proj-img{display:block; width:100%; aspect-ratio:16/10; padding:0; border:0; cursor:zoom-in; background:#EEF0F2; overflow:hidden}
-.proj-img img{width:100%; height:100%; object-fit:cover; transition:transform .4s}
+/* botões, cartões e figuras: retos, sem sombra, sem pulo */
+.btn{border-radius:var(--r); font-weight:600; padding:13px 22px}
+.btn:hover,.btn.primary:hover,.btn.ghost:hover,.btn.dark:hover,.btn.outline:hover{transform:none}
+.card:hover{transform:none}
+.card,.shot,.figure,.choice,.faq details,.rt,.contact-wrap,.contact-item,.thumb,.hero-photo,.proj,.sectors{border-radius:var(--r)}
+.shot:hover .shot-img img,.figure:hover img,.thumb:hover img,.proj-img:hover img{transform:none}
+.thumb:hover{transform:none}
+.thumb::after{display:none}
+.nav a,.nav .nav-cta,.nav-mobile a.mob-cta,.menu-toggle{border-radius:var(--r)}
+.photo-chip b{letter-spacing:.02em; text-transform:none; font-size:12.5px}
+.foot-grid .foot-h{font-family:var(--f-txt); font-size:13px; font-weight:600; letter-spacing:0; text-transform:none; color:#fff; margin:0 0 12px}
+.faq summary{font-weight:700; font-size:16.5px}
+.faq details{border-width:0 0 1px; background:none; padding:0}
+.faq{gap:0; border-top:1px solid var(--line)}
+.faq details[open]{border-color:var(--line)}
+.sector .ico{display:none}
+.wa-float{color:#0B2614}
+
+/* ---------------- Topo ---------------- */
+.hero-bim{padding:clamp(40px,5.5vw,72px) 0 0}
+.hero-bim .hero-grid{grid-template-columns:1fr 1.12fr; align-items:center; gap:clamp(28px,4vw,56px)}
+.hero-bim h1{font-size:clamp(31px,3.9vw,50px); line-height:1.06}
+.hero-bim .lead{max-width:56ch; color:#C9C9C4}
+.hero-bim .kicker{margin-bottom:18px}
+.fatos{list-style:none; margin:26px 0 0; padding:18px 0 0; border-top:1px solid rgba(255,255,255,.12); display:flex; flex-wrap:wrap; gap:6px 0; font-size:14px; color:var(--muted-dark)}
+.fatos li+li::before{content:"·"; padding:0 10px; color:#6A6A66}
+.fatos b{color:#fff; font-weight:600}
+
+.modelo{margin:0}
+.modelo-tela{position:relative; aspect-ratio:4/3; background:var(--ink)}
+.modelo-tela picture,.modelo-img{display:block; width:100%; height:100%}
+.modelo-img{object-fit:contain}
+.modelo-video{position:absolute; inset:0; width:100%; height:100%; object-fit:contain; opacity:0; transition:opacity .6s; background:var(--ink)}
+.modelo-video.on{opacity:1}
+.modelo figcaption{font-size:13px; color:#8F8F8A; padding:10px 0 0; border-top:1px solid rgba(255,255,255,.1); margin-top:4px}
+
+.credbar{grid-template-columns:repeat(3,1fr); margin-top:clamp(36px,5vw,56px)}
+.cred b{font-size:18px; color:#fff; font-weight:700}
+
+/* ---------------- Lista de serviços (no lugar dos cartões) ---------------- */
+.serv{display:grid; grid-template-columns:1.25fr 1fr; gap:clamp(28px,5vw,72px)}
+.serv h3{font-size:15px; font-family:var(--f-txt); font-weight:600; color:var(--muted); margin:0 0 6px; letter-spacing:0}
+.serv ul{list-style:none; margin:0; padding:0; border-top:1px solid var(--text)}
+.serv li{border-bottom:1px solid var(--line)}
+.serv li a,.serv li > span{display:grid; grid-template-columns:minmax(0,15em) 1fr; gap:4px 24px; padding:15px 0; text-decoration:none; color:var(--text)}
+.serv li b{font-family:var(--f-tit); font-weight:700; font-size:16.5px; letter-spacing:-.005em}
+.serv li i{font-style:normal; color:var(--muted); font-size:15px; line-height:1.5}
+.serv li a:hover b{text-decoration:underline; text-decoration-color:var(--brand); text-decoration-thickness:3px; text-underline-offset:4px}
+.serv .obs{font-size:14px; color:var(--muted); margin:14px 0 0}
+
+/* ---------------- Estrutural: grade assimétrica ---------------- */
+.est{display:grid; grid-template-columns:1fr 1.5fr; gap:clamp(24px,4vw,56px); align-items:start}
+.est-txt p{color:var(--muted); margin:14px 0 0}
+.est-imgs{display:grid; grid-template-columns:1.4fr 1fr; grid-template-rows:auto auto; gap:12px}
+.est-imgs figure{margin:0}
+.est-imgs figure:first-child{grid-row:1 / span 2}
+.est-imgs button{display:block; width:100%; padding:0; border:1px solid var(--line); background:#F4F3F0; cursor:zoom-in; aspect-ratio:4/3}
+.est-imgs figure:first-child button{aspect-ratio:auto; height:calc(100% - 30px)}
+.est-imgs img{width:100%; height:100%; object-fit:contain}
+.est-imgs figcaption,.fig-leg{font-size:13px; color:var(--muted); padding-top:7px; line-height:1.4}
+
+/* ---------------- Compatibilização: texto + figuras sem cartão ---------------- */
+.compat{display:grid; grid-template-columns:1.5fr 1fr; gap:clamp(24px,4vw,56px); align-items:start}
+.compat .big button,.compat .small button{display:block; width:100%; padding:0; border:0; background:#0E0E0E; cursor:zoom-in}
+.compat img{width:100%; height:auto}
+.compat .fig-leg{color:#8F8F8A}
+.compat .small{margin-top:22px}
+.compat ul{list-style:none; margin:18px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.14)}
+.compat li{padding:12px 0; border-bottom:1px solid rgba(255,255,255,.1); color:#C9C9C4; font-size:15.5px}
+
+/* ---------------- Projetos: linhas com ficha técnica ---------------- */
+.projs{display:grid; gap:0; grid-template-columns:1fr; border-top:1px solid var(--text)}
+.proj{display:grid; grid-template-columns:1.25fr 1fr; gap:clamp(20px,3.5vw,48px); background:none; border:0; border-bottom:1px solid var(--line); border-radius:0; padding:26px 0}
+.proj-img{display:block; width:100%; aspect-ratio:16/10; padding:0; border:1px solid var(--line); cursor:zoom-in; background:#EEEDEA; overflow:hidden}
+.proj-img img{width:100%; height:100%; object-fit:cover}
 .proj-img.fit img{object-fit:contain; padding:8px; background:#fff}
-.proj-img:hover img{transform:scale(1.03)}
-.proj-body{padding:18px 20px 20px; border-top:1px solid var(--line)}
-.proj-body h3{margin-bottom:10px}
-.proj-body dl{margin:0; display:grid; gap:8px}
-.proj-body dt{font-size:11px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--brand-deep)}
-.proj-body dd{margin:0; font-size:14.5px; color:var(--text); line-height:1.5}
-.mais-tit{margin:36px 0 14px; font-size:16px; color:var(--muted)}
+.proj-body{padding:0; border:0; align-self:center}
+.proj-body h3{font-size:21px; margin-bottom:14px}
+.proj-body dl{margin:0; display:grid; grid-template-columns:6.5em 1fr; gap:10px 16px; font-size:15px}
+.proj-body dt{font-size:14px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--muted)}
+.proj-body dd{margin:0; line-height:1.5}
+.mais-tit{margin:34px 0 12px; font-size:15px; font-family:var(--f-txt); font-weight:600; color:var(--muted)}
+.gallery .thumb{border-color:var(--line); background:#fff}
+
+/* ---------------- Passos: linha numerada, sem caixas ---------------- */
+.passos{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid var(--text)}
+.passo{padding:20px 22px 6px 0; border:0; background:none; border-radius:0}
+.passo + .passo{padding-left:22px; border-left:1px solid var(--line)}
+.passo-n{display:block; font-size:15px; font-weight:800; color:var(--brand-deep); margin-bottom:10px; letter-spacing:0}
+.passo h3{font-size:17.5px; margin-bottom:6px}
+.passo p{margin:0; font-size:15px; color:var(--muted); line-height:1.55}
+
+/* ---------------- Ferramentas e obras ---------------- */
+.ferr{display:grid; grid-template-columns:1fr 1fr 1fr; gap:14px; margin-top:8px}
+.ferr figure{margin:0}
+.ferr button{display:block; width:100%; padding:0; border:1px solid var(--line); background:#fff; cursor:zoom-in; aspect-ratio:4/3}
+.ferr img{width:100%; height:100%; object-fit:contain; padding:6px}
+.obras{columns:2; column-gap:56px; list-style:none; margin:0; padding:0; border-top:1px solid var(--text)}
+.obras li{break-inside:avoid; padding:13px 0; border-bottom:1px solid var(--line); display:grid; grid-template-columns:minmax(0,13em) 1fr; gap:4px 18px}
+.obras b{font-family:var(--f-tit); font-weight:700; font-size:16px}
+.obras span{color:var(--muted); font-size:15px}
+.two-col{display:grid; grid-template-columns:1fr 1.5fr; gap:clamp(24px,4vw,56px); align-items:start}
 
 @media (max-width:1040px){
   .passos{grid-template-columns:repeat(2,1fr)}
-  .projs{grid-template-columns:repeat(2,1fr)}
+  .passo:nth-child(3){padding-left:0; border-left:0}
+  .serv,.est,.compat,.two-col{grid-template-columns:1fr}
 }
 @media (max-width:860px){
   .hero-bim .hero-grid{grid-template-columns:1fr}
-  .projs{grid-template-columns:1fr}
+  .proj{grid-template-columns:1fr; gap:14px}
+  .credbar{grid-template-columns:1fr}
+  .cred{border-right:0; border-bottom:1px solid rgba(255,255,255,.12); padding:16px 0}
+  .obras{columns:1}
 }
 @media (max-width:620px){
   .passos{grid-template-columns:1fr}
-  .camadas{position:static; border-radius:0; border:0; border-top:1px solid rgba(255,255,255,.12); min-width:0; backdrop-filter:none; background:#1E1E1E}
-  .camadas ul{grid-template-columns:1fr 1fr; gap:6px 12px}
-  .camadas .tudo{grid-column:1/-1}
-  .modelo-tela{aspect-ratio:auto}
-  .modelo-tela picture{aspect-ratio:4/3}
+  .passo,.passo + .passo{padding:16px 0; border-left:0; border-bottom:1px solid var(--line)}
+  .serv li a,.serv li > span,.obras li{grid-template-columns:1fr}
+  .est-imgs{grid-template-columns:1fr}
+  .est-imgs figure:first-child{grid-row:auto}
+  .est-imgs figure:first-child button{aspect-ratio:4/3; height:auto}
+  .ferr{grid-template-columns:1fr 1fr}
   .modelo-video{display:none}
+  .proj-body dl{grid-template-columns:1fr; gap:2px}
+  .proj-body dd{margin-bottom:8px}
 }
-
-/* acessibilidade (28/11/2026): título do rodapé como h2 com o mesmo visual; contraste do botão flutuante */
-.foot-grid .foot-h{font-family:'Inter',sans-serif; font-size:12px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; margin:0 0 14px; color:var(--brand)}
-.wa-float{color:#0B2614}
+.hero-photo::after{display:none}
+.hero-photo{border:1px solid rgba(255,255,255,.12)}
+/* ajustes após a 1ª captura (28/11) */
+.est-imgs{grid-template-columns:1fr 1fr; grid-template-rows:auto}
+.est-imgs figure:first-child{grid-row:auto; grid-column:1 / -1}
+.est-imgs figure:first-child button{aspect-ratio:16/9; height:auto}
+.obras{columns:1}
+.obras li{grid-template-columns:minmax(0,15em) 1fr}
+.proj{grid-template-columns:1fr 1fr}
+@media (max-width:620px){
+  .fatos{display:grid; gap:4px}
+  .fatos li+li::before{display:none}
+}
+.step h3{margin:0 0 6px; font-size:16.5px}
