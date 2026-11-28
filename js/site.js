@@ -103,3 +103,31 @@ var anoEl=document.getElementById('ano'); if(anoEl) anoEl.textContent = new Date
   window.addEventListener('load', onChange);
   sweep();
 })();
+
+/* Topo: vídeo do modelo em loop (só no computador, depois do carregamento) e painel de camadas sincronizado. 28/11/2026 */
+(function(){
+  var v = document.querySelector('.modelo-video');
+  var p = document.querySelector('.camadas');
+  if(!v || !p) return;
+  var reduz = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function reinicia(){ p.classList.remove('run'); void p.offsetWidth; p.classList.add('run'); }
+  if(reduz){ p.classList.remove('run'); return; }
+  var webm = v.getAttribute('data-webm'), mp4 = v.getAttribute('data-mp4');
+  var computador = matchMedia('(min-width: 861px) and (hover: hover)').matches;
+  var economia = navigator.connection && navigator.connection.saveData;
+  if((!webm && !mp4) || !computador || economia) return;
+  function liga(){
+    if(webm){ var s1 = document.createElement('source'); s1.src = webm; s1.type = 'video/webm'; v.appendChild(s1); }
+    if(mp4){ var s2 = document.createElement('source'); s2.src = mp4; s2.type = 'video/mp4'; v.appendChild(s2); }
+    var ultimo = 0;
+    v.addEventListener('playing', function(){ v.classList.add('on'); reinicia(); }, {once:true});
+    v.addEventListener('timeupdate', function(){ if(v.currentTime + 0.5 < ultimo) reinicia(); ultimo = v.currentTime; });
+    v.load();
+    var t = v.play(); if(t && t.catch) t.catch(function(){});
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ var r = v.play(); if(r && r.catch) r.catch(function(){}); } else v.pause(); }); }).observe(v);
+    }
+  }
+  if(document.readyState === 'complete') setTimeout(liga, 400);
+  else window.addEventListener('load', function(){ setTimeout(liga, 400); });
+})();

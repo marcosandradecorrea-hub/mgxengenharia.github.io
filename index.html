@@ -12,8 +12,8 @@
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Projeto Elétrico, SPDA e AVCB em Juiz de Fora | MGX Engenharia</title>
-<meta name="description" content="Projetos elétricos em BIM (Revit), SPDA, AVCB e laudos em Juiz de Fora. Engenheiro eletricista com ART do CREA-MG. Nota 5,0 no Google. Fale no WhatsApp."/>
+<title>Projeto Complementar em BIM, SPDA e AVCB em Juiz de Fora | MGX Engenharia</title>
+<meta name="description" content="Projetos elétrico, hidrossanitário, de incêndio (AVCB), telecom e SPDA modelados no Revit e conferidos contra a estrutura. Laudos com medição em Juiz de Fora. ART em todo projeto."/>
 <meta name="theme-color" content="#1A1A1A"/>
 <link rel="canonical" href="https://www.mgxengenhariasi.com.br/"/>
 <link rel="icon" type="image/png" href="img/mgx-icone.png"/>
@@ -21,8 +21,8 @@
 <meta property="og:type" content="website"/>
 <meta property="og:locale" content="pt_BR"/>
 <meta property="og:site_name" content="MGX Engenharia e Soluções Integradas"/>
-<meta property="og:title" content="Projeto Elétrico, SPDA e AVCB em Juiz de Fora | MGX Engenharia"/>
-<meta property="og:description" content="Projetos elétricos em BIM (Revit), SPDA, AVCB e laudos em Juiz de Fora. Engenheiro eletricista com ART do CREA-MG. Nota 5,0 no Google. Fale no WhatsApp."/>
+<meta property="og:title" content="Projeto Complementar em BIM, SPDA e AVCB em Juiz de Fora | MGX Engenharia"/>
+<meta property="og:description" content="Projetos elétrico, hidrossanitário, de incêndio (AVCB), telecom e SPDA modelados no Revit e conferidos contra a estrutura. Laudos com medição em Juiz de Fora. ART em todo projeto."/>
 <meta property="og:url" content="https://www.mgxengenhariasi.com.br/"/>
 <!-- TROCAR: imagem de compartilhamento 1200x630 feita no Canva (og-*.jpg) -->
 <meta property="og:image" content="https://www.mgxengenhariasi.com.br/img/capa-galpao.jpg"/>
@@ -30,6 +30,7 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link rel="preload" as="image" type="image/webp" fetchpriority="high" imagesrcset="img/topo/topo-poster-720.webp 720w, img/topo/topo-poster-1200.webp 1200w" imagesizes="(max-width:860px) 92vw, 600px"/>
 <link rel="stylesheet" href="css/site.css"/>
 <script>
 (function(){
@@ -42,55 +43,133 @@
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
- "@type": "ProfessionalService",
- "name": "MGX Engenharia e Soluções Integradas",
- "url": "https://www.mgxengenhariasi.com.br/",
- "logo": "https://www.mgxengenhariasi.com.br/img/mgx-logo.png",
- "image": "https://www.mgxengenhariasi.com.br/img/capa-galpao.jpg",
- "telephone": "+55-32-98472-9995",
- "email": "contato@mgxengenhariasi.com.br",
- "address": {
-  "@type": "PostalAddress",
-  "streetAddress": "Rua Visconde de Mauá, 620",
-  "addressLocality": "Juiz de Fora",
-  "addressRegion": "MG",
-  "postalCode": "36015-260",
-  "addressCountry": "BR"
- },
- "areaServed": [
+ "@graph": [
   {
-   "@type": "City",
-   "name": "Juiz de Fora"
+   "@type": "ProfessionalService",
+   "name": "MGX Engenharia e Soluções Integradas",
+   "url": "https://www.mgxengenhariasi.com.br/",
+   "logo": "https://www.mgxengenhariasi.com.br/img/mgx-logo.png",
+   "image": "https://www.mgxengenhariasi.com.br/img/capa-galpao.jpg",
+   "telephone": "+55-32-98472-9995",
+   "email": "contato@mgxengenhariasi.com.br",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Visconde de Mauá, 620",
+    "addressLocality": "Juiz de Fora",
+    "addressRegion": "MG",
+    "postalCode": "36015-260",
+    "addressCountry": "BR"
+   },
+   "areaServed": [
+    {
+     "@type": "City",
+     "name": "Juiz de Fora"
+    },
+    {
+     "@type": "State",
+     "name": "Minas Gerais"
+    },
+    {
+     "@type": "Country",
+     "name": "Brasil"
+    }
+   ],
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+     ],
+     "opens": "08:00",
+     "closes": "18:00"
+    }
+   ],
+   "knowsAbout": [
+    "Projeto elétrico",
+    "BIM",
+    "Revit",
+    "SPDA",
+    "Cabeamento estruturado",
+    "AVCB",
+    "Projeto de incêndio",
+    "Projeto hidrossanitário",
+    "Projeto estrutural",
+    "Laudo de instalações elétricas"
+   ]
   },
   {
-   "@type": "Country",
-   "name": "Brasil"
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Vocês fazem projeto para outra cidade?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. Fazemos os projetos complementares em BIM a distância para Minas Gerais e o Sudeste. Vamos à obra no máximo uma vez, quando ela pede. Quando contratado, também fazemos o pedido de ligação na distribuidora de energia da cidade."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "O que preciso mandar para pedir orçamento?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A planta da arquitetura (PDF, DWG ou RVT), a cidade e o tipo de obra. Se já tiver o projeto estrutural, mande junto: o projeto é conferido contra ele."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Por que fazer o projeto em BIM?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Elétrica, hidráulica e incêndio são modelados em 3D no Revit, por cima da estrutura. Se um eletroduto ou tubo bate em viga, isso aparece no projeto, não na obra. A lista de materiais sai do mesmo modelo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Vocês acompanham o processo até o AVCB?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. No projeto de incêndio, acompanhamos o processo no Corpo de Bombeiros (CBMMG) até sair o AVCB, ou o CLCB nos imóveis de menor risco. O AVCB vale 5 anos. Também instalamos placas de sinalização, extintores e luminárias de emergência."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "E o pedido de ligação na CEMIG?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Quando contratado, fazemos o pedido de ligação nova ou de aumento de carga na CEMIG. Acompanhamos até a liberação para montar o padrão de entrada."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "De quanto em quanto tempo o SPDA precisa ser inspecionado?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pela ABNT NBR 5419:2026, a inspeção completa é feita a cada 3 anos na maioria das edificações, como residências, condomínios, comércios e escritórios. É feita todo ano em indústrias com risco de explosão ou atmosfera corrosiva, em regiões litorâneas e em serviços essenciais, como energia, água, telecomunicações e saúde. Fora do prazo, inspecione depois de reforma, ampliação ou mudança de uso do prédio, depois de alteração no próprio para-raios e quando houver suspeita de que um raio atingiu o sistema."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "O projeto sai com ART?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. Cada projeto e cada laudo sai com a ART do profissional habilitado para a disciplina, registrada no CREA do estado da obra."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Em que formato vocês entregam?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "PDF e pranchas impressas, sempre. DWG quando você pedir."
+     }
+    }
+   ]
   }
- ],
- "openingHoursSpecification": [
-  {
-   "@type": "OpeningHoursSpecification",
-   "dayOfWeek": [
-    "Monday",
-    "Tuesday",
-    "Wednesday",
-    "Thursday",
-    "Friday"
-   ],
-   "opens": "08:00",
-   "closes": "18:00"
-  }
- ],
- "knowsAbout": [
-  "Projeto elétrico",
-  "BIM",
-  "Revit",
-  "SPDA",
-  "Cabeamento estruturado",
-  "AVCB",
-  "Projeto de incêndio",
-  "Projeto hidrossanitário",
-  "Laudo de instalações elétricas"
  ]
 }
 </script>
@@ -144,45 +223,64 @@
     </nav>
   </div>
 </div>
+<main id="conteudo">
 
-<!-- ============ HERO ============ -->
-<header class="dark hero" id="topo">
+<!-- ============ TOPO ============ -->
+<header class="dark hero hero-bim" id="topo">
   <div class="container">
     <div class="hero-grid">
-      <div>
-        <div class="kicker"><span class="dot"></span> Juiz de Fora e região · Projetos em BIM para todo o Brasil</div>
-        <h1>Projeto elétrico, SPDA e AVCB em Juiz de Fora, com projeto em <em>BIM</em>.</h1>
+      <div class="hero-txt">
+        <div class="kicker"><span class="dot"></span> Juiz de Fora/MG · Projetos em BIM para Minas e o Sudeste</div>
+        <h1>Projeto complementar em BIM que bate com a <em>estrutura</em>.</h1>
         <p class="lead">
-          Fazemos o projeto inteiro no Revit, em 3D e compatibilizado com a estrutura. Em Juiz de Fora e região,
-          também fazemos a inspeção e o laudo de SPDA e das instalações elétricas, e o projeto de incêndio para o AVCB.
-          Tudo com ART.
+          Elétrico, hidrossanitário, incêndio (AVCB), telecom e SPDA modelados no Revit e conferidos contra a estrutura.
+          Em Juiz de Fora e região, também fazemos inspeção e laudo de SPDA e de instalações elétricas, com medição. Tudo com ART.
         </p>
         <div class="cta-row">
-          <a class="btn primary" href="https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" onclick="return gtag_report_conversion('https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20quero%20um%20or%C3%A7amento.');">Orçamento pelo WhatsApp</a>
+          <a class="btn primary" href="https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" onclick="return gtag_report_conversion('https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20quero%20um%20or%C3%A7amento.');">Chamar no WhatsApp</a>
           <a class="btn ghost" href="projetos-bim.html">Ver projetos em BIM</a>
         </div>
-        <div class="rating"><span class="stars" aria-hidden="true">★★★★★</span> <span><b>5,0 no Google</b> · 8 avaliações</span></div>
-        <!-- TROCAR: pôr o link do Perfil da Empresa no Google na nota acima, quando o Marcos passar o link curto -->
+        <ul class="confia" aria-label="Por que confiar">
+          <li>Nota 5,0 no Google</li>
+          <li>Template e plugin próprios</li>
+          <li>ART em todo projeto</li>
+        </ul>
       </div>
-      <aside class="hero-photo">
-        <img alt="Engenheiro da MGX em levantamento de campo com estação total" fetchpriority="high" src="img/campo-levantamento-estacao-total.jpg"/>
-        <div class="photo-chip">
-          <b>Levantamento em campo</b>
-          <span>Estação total para cadastro da edificação</span>
+      <figure class="modelo">
+        <div class="modelo-bar" aria-hidden="true"><span class="mb-dots"><i></i><i></i><i></i></span><span>Vista 3D · modelo compatibilizado</span></div>
+        <div class="modelo-tela">
+          <picture>
+            <source type="image/webp" srcset="img/topo/topo-poster-720.webp 720w, img/topo/topo-poster-1200.webp 1200w" sizes="(max-width:860px) 92vw, 600px"/>
+            <img class="modelo-img" alt="Modelo no Revit de uma residência de dois pavimentos: estrutura de concreto em azul e eletrodutos da elétrica em laranja passando entre vigas e pilares" src="img/topo/topo-poster-720.jpg" width="1200" height="900" fetchpriority="high" decoding="async"/>
+          </picture>
+          <!-- Vídeo em loop (10 s): preencher data-webm e data-mp4 quando o render ficar pronto.
+               Só toca no computador, depois do carregamento, sem "economia de dados" nem "reduzir movimento". -->
+          <video class="modelo-video" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"
+                 poster="img/topo/topo-poster-1200.webp" data-webm="" data-mp4=""></video>
+          <div class="camadas run">
+            <div class="camadas-tit">Camadas do modelo</div>
+            <ul>
+            <li class="c1" style="--c:#BDBDBD"><span class="cx" aria-hidden="true"></span>Estrutura</li>
+            <li class="c2" style="--c:#4FA3D9"><span class="cx" aria-hidden="true"></span>Hidrossanitário</li>
+            <li class="c3" style="--c:#FFC107"><span class="cx" aria-hidden="true"></span>Elétrica</li>
+            <li class="c4" style="--c:#E53935"><span class="cx" aria-hidden="true"></span>Incêndio</li>
+              <li class="c5 tudo"><span class="cx" aria-hidden="true"></span>Tudo compatibilizado</li>
+            </ul>
+          </div>
         </div>
-      </aside>
+      </figure>
     </div>
 
     <div class="credbar">
       <div class="cred"><b>CREA-MG 339105</b><span>Engenheiro eletricista responsável</span></div>
       <div class="cred"><b>ART</b><span>Em todo projeto e laudo</span></div>
-      <div class="cred"><b>100% em BIM</b><span>Revit 3D, sem projeto em CAD 2D</span></div>
+      <div class="cred"><b>Revit 3D</b><span>Projetos modelados e conferidos com a estrutura</span></div>
       <div class="cred"><b>Desde 2022</b><span>MGX Engenharia e Soluções Integradas</span></div>
     </div>
   </div>
 </header>
 
-<!-- ============ O QUE VOCÊ PRECISA ============ -->
+<!-- ============ SERVIÇOS ============ -->
 <section class="section paper" id="servicos">
   <div class="container">
     <div class="section-title reveal">
@@ -195,19 +293,20 @@
         <div class="choice-body">
           <h3>Para a sua obra ou imóvel em Juiz de Fora</h3>
           <ul class="links">
+            <li><a href="projeto-estrutural-e-complementares-juiz-de-fora.html">Projeto estrutural e complementares</a></li>
             <li><a href="projeto-eletrico-juiz-de-fora.html">Projeto elétrico residencial e comercial</a></li>
             <li><a href="spda.html">SPDA (para-raios): projeto, instalação e laudo</a></li>
             <li><a href="avcb.html">AVCB e projeto de incêndio</a></li>
             <li><a href="laudo-eletrico.html">Laudo das instalações elétricas</a></li>
             <li><a href="projeto-eletrico-juiz-de-fora.html#cemig">Pedido de carga na CEMIG</a></li>
           </ul>
-          <p class="smallprint" style="margin-top:0">Também executamos a instalação de SPDA e a parte de campo do AVCB: placas de sinalização, extintores e luminárias de emergência.</p>
+          <p class="smallprint" style="margin-top:0">No incêndio, acompanhamos o processo até o AVCB. Na CEMIG, quando contratado, até a liberação do padrão de entrada. Também executamos a instalação de SPDA e instalamos placas de sinalização, extintores e luminárias de emergência.</p>
         </div>
       </article>
       <article class="choice dark reveal">
         <div class="choice-media"><img alt="Residência com todas as disciplinas compatibilizadas no Revit" loading="lazy" src="img/bim-todas-disciplinas.jpg"/></div>
         <div class="choice-body">
-          <h3>Projeto a distância, para qualquer cidade</h3>
+          <h3>Projeto a distância, para Minas e o Sudeste</h3>
           <ul class="links">
             <li><a href="projetos-bim.html#eletrico">Projeto elétrico em BIM</a></li>
             <li><a href="projetos-bim.html#telecom">Cabeamento estruturado, telecom e CFTV</a></li>
@@ -218,6 +317,22 @@
         </div>
       </article>
     </div>
+  </div>
+</section>
+
+<!-- ============ COMO FUNCIONA ============ -->
+<section class="section white" id="processo">
+  <div class="container">
+    <div class="section-title reveal">
+      <div class="eyebrow">Como funciona</div>
+      <h2>Do primeiro contato à entrega</h2>
+    </div>
+    <ol class="passos">
+      <li class="passo reveal"><span class="passo-n" aria-hidden="true">01</span><h3>Você manda a planta</h3><p>Arquitetura em PDF, DWG ou RVT, pelo WhatsApp ou por e-mail. Para laudo, o endereço e algumas fotos.</p></li>
+      <li class="passo reveal"><span class="passo-n" aria-hidden="true">02</span><h3>Proposta por escrito</h3><p>Escopo, prazo e valor, com o que entra e o que não entra.</p></li>
+      <li class="passo reveal"><span class="passo-n" aria-hidden="true">03</span><h3>Projeto no Revit</h3><p>Modelado em 3D e conferido contra a estrutura. Entrega em PDF e pranchas impressas, com ART.</p></li>
+      <li class="passo reveal"><span class="passo-n" aria-hidden="true">04</span><h3>Acompanhamento</h3><p>No incêndio, até o AVCB. Na CEMIG, quando contratado, até a liberação do padrão de entrada.</p></li>
+    </ol>
   </div>
 </section>
 
@@ -244,6 +359,46 @@
         </figure>
     </div>
     <div class="cta-row"><a class="btn ghost" href="projetos-bim.html">Ver projetos em BIM</a></div>
+  </div>
+</section>
+
+<!-- ============ PROJETOS ============ -->
+<section class="section paper" id="portfolio">
+  <div class="container">
+    <div class="section-title reveal">
+      <div class="eyebrow">Projetos</div>
+      <h2>Projetos e laudos</h2>
+      <p>Obras reais, sem nome, endereço ou selo de cliente. Clique na imagem para ampliar.</p>
+    </div>
+    <div class="projs">
+      <article class="proj reveal">
+        <button class="proj-img" type="button" data-src="img/capa-galpao.jpg" data-alt="Galpão modelado no Revit com eletrocalhas, luminárias e quadros presos à estrutura metálica" aria-label="Ampliar: Galpão modelado no Revit com eletrocalhas, luminárias e quadros presos à estrutura metálica"><img alt="Galpão modelado no Revit com eletrocalhas, luminárias e quadros presos à estrutura metálica" loading="lazy" src="img/capa-galpao.jpg"/></button>
+        <div class="proj-body"><h3>Galpão industrial</h3><dl><dt>Porte</dt><dd>Galpão em estrutura metálica, pé-direito alto</dd><dt>Projetos</dt><dd>Elétrica com eletrocalhas e quadros, telecom e CFTV, SPDA</dd></dl></div>
+      </article>
+      <article class="proj reveal">
+        <button class="proj-img" type="button" data-src="img/bim-todas-disciplinas.jpg" data-alt="Residência com elétrica, hidráulica, telecom e estrutura no mesmo modelo do Revit" aria-label="Ampliar: Residência com elétrica, hidráulica, telecom e estrutura no mesmo modelo do Revit"><img alt="Residência com elétrica, hidráulica, telecom e estrutura no mesmo modelo do Revit" loading="lazy" src="img/bim-todas-disciplinas.jpg"/></button>
+        <div class="proj-body"><h3>Residência</h3><dl><dt>Porte</dt><dd>2 pavimentos, com caixas d'água e aquecimento solar</dd><dt>Projetos</dt><dd>Elétrica, hidrossanitário e telecom, compatibilizados com a estrutura</dd></dl></div>
+      </article>
+      <article class="proj reveal">
+        <button class="proj-img fit" type="button" data-src="img/incendio-proj-isometrico-hidrantes.jpg" data-alt="Isométrico da rede de hidrantes de um prédio residencial, do reservatório ao hidrante de recalque" aria-label="Ampliar: Isométrico da rede de hidrantes de um prédio residencial, do reservatório ao hidrante de recalque"><img alt="Isométrico da rede de hidrantes de um prédio residencial, do reservatório ao hidrante de recalque" loading="lazy" src="img/incendio-proj-isometrico-hidrantes.jpg"/></button>
+        <div class="proj-body"><h3>Prédio residencial</h3><dl><dt>Porte</dt><dd>Prumada com 9 hidrantes, do reservatório ao hidrante de recalque</dd><dt>Projetos</dt><dd>Incêndio (PSCIP), com acompanhamento até o AVCB</dd></dl></div>
+      </article>
+    </div>
+    <h3 class="mais-tit reveal">Mais imagens</h3>
+    <div class="gallery" id="gallery">
+      <button aria-label="Ampliar: Residência em corte, com pontos elétricos, hidráulica e telecom" class="thumb reveal" data-alt="Residência em corte, com pontos elétricos, hidráulica e telecom" data-src="img/residencia-maquete.jpg" type="button"><img alt="Residência em corte, com pontos elétricos, hidráulica e telecom" loading="lazy" src="img/residencia-maquete.jpg"/></button>
+      <button aria-label="Ampliar: Instalação elétrica de residência modelada dentro da estrutura de concreto translúcida" class="thumb reveal" data-alt="Instalação elétrica de residência modelada dentro da estrutura de concreto translúcida" data-src="img/bim-eletrico-na-estrutura.jpg" type="button"><img alt="Instalação elétrica de residência modelada dentro da estrutura de concreto translúcida" loading="lazy" src="img/bim-eletrico-na-estrutura.jpg"/></button>
+      <button aria-label="Ampliar: Corte na laje com eletrodutos e caixas" class="thumb reveal" data-alt="Corte na laje com eletrodutos e caixas" data-src="img/bim-corte-laje.jpg" type="button"><img alt="Corte na laje com eletrodutos e caixas" loading="lazy" src="img/bim-corte-laje.jpg"/></button>
+      <button aria-label="Ampliar: SPDA de galpão em 3D: captação, descidas e aterramento" class="thumb reveal" data-alt="SPDA de galpão em 3D: captação, descidas e aterramento" data-src="img/spda-galpao.jpg" type="button"><img alt="SPDA de galpão em 3D: captação, descidas e aterramento" loading="lazy" src="img/spda-galpao.jpg"/></button>
+      <button aria-label="Ampliar: Telecom e CFTV: rack, eletrocalha e câmeras" class="thumb reveal" data-alt="Telecom e CFTV: rack, eletrocalha e câmeras" data-src="img/telecom-cftv-galpao.jpg" type="button"><img alt="Telecom e CFTV: rack, eletrocalha e câmeras" loading="lazy" src="img/telecom-cftv-galpao.jpg"/></button>
+      <button aria-label="Ampliar: Planta elétrica de documentação com fiação gerada pelo plugin" class="thumb reveal" data-alt="Planta elétrica de documentação com fiação gerada pelo plugin" data-src="img/plugin-planta.jpg" type="button"><img alt="Planta elétrica de documentação com fiação gerada pelo plugin" loading="lazy" src="img/plugin-planta.jpg"/></button>
+      <button aria-label="Ampliar: Diagrama unifilar gerado pelo plugin a partir do modelo" class="thumb reveal" data-alt="Diagrama unifilar gerado pelo plugin a partir do modelo" data-src="img/plugin-unifilar.jpg" type="button"><img alt="Diagrama unifilar gerado pelo plugin a partir do modelo" loading="lazy" src="img/plugin-unifilar.jpg"/></button>
+      <button aria-label="Ampliar: Projeto de prevenção e combate a incêndio" class="thumb reveal" data-alt="Projeto de prevenção e combate a incêndio" data-src="img/exemplo-avcb-1.jpg" type="button"><img alt="Projeto de prevenção e combate a incêndio" loading="lazy" src="img/exemplo-avcb-1.jpg"/></button>
+    </div>
+    <div class="cta-row">
+      <a class="btn outline" href="portfolio.html">Ver o portfólio completo</a>
+      <a class="btn primary" href="https://wa.me/5532984729995?text=Ol%C3%A1%2C%20quero%20receber%20o%20portf%C3%B3lio%20em%20PDF%20da%20MGX." target="_blank" rel="noopener" onclick="return gtag_report_conversion('https://wa.me/5532984729995?text=Ol%C3%A1%2C%20quero%20receber%20o%20portf%C3%B3lio%20em%20PDF%20da%20MGX.');">Pedir o portfólio em PDF</a>
+    </div>
   </div>
 </section>
 
@@ -294,46 +449,6 @@
   </div>
 </section>
 
-<!-- ============ PORTFÓLIO ============ -->
-<section class="section dark" id="portfolio">
-  <div class="container">
-    <div class="section-title reveal">
-      <div class="eyebrow">Trabalhos</div>
-      <h2>Projetos e laudos</h2>
-      <p>Imagens sem nome, endereço ou selo de cliente. Clique para ampliar.</p>
-    </div>
-    <div class="gallery" id="gallery">
-      <button aria-label="Ampliar: Galpão com eletrocalhas e quadros, modelado no Revit" class="thumb reveal" data-alt="Galpão com eletrocalhas e quadros, modelado no Revit" data-src="img/capa-galpao.jpg" type="button"><img alt="Galpão com eletrocalhas e quadros, modelado no Revit" loading="lazy" src="img/capa-galpao.jpg"/></button>
-      <button aria-label="Ampliar: Residência com elétrica, hidráulica, telecom e estrutura no mesmo modelo" class="thumb reveal" data-alt="Residência com elétrica, hidráulica, telecom e estrutura no mesmo modelo" data-src="img/bim-todas-disciplinas.jpg" type="button"><img alt="Residência com elétrica, hidráulica, telecom e estrutura no mesmo modelo" loading="lazy" src="img/bim-todas-disciplinas.jpg"/></button>
-      <button aria-label="Ampliar: Corte na laje com eletrodutos e caixas" class="thumb reveal" data-alt="Corte na laje com eletrodutos e caixas" data-src="img/bim-corte-laje.jpg" type="button"><img alt="Corte na laje com eletrodutos e caixas" loading="lazy" src="img/bim-corte-laje.jpg"/></button>
-      <button aria-label="Ampliar: SPDA de galpão em 3D: captação, descidas e aterramento" class="thumb reveal" data-alt="SPDA de galpão em 3D: captação, descidas e aterramento" data-src="img/spda-galpao.jpg" type="button"><img alt="SPDA de galpão em 3D: captação, descidas e aterramento" loading="lazy" src="img/spda-galpao.jpg"/></button>
-      <button aria-label="Ampliar: Telecom e CFTV: rack, eletrocalha e câmeras" class="thumb reveal" data-alt="Telecom e CFTV: rack, eletrocalha e câmeras" data-src="img/telecom-cftv-galpao.jpg" type="button"><img alt="Telecom e CFTV: rack, eletrocalha e câmeras" loading="lazy" src="img/telecom-cftv-galpao.jpg"/></button>
-      <button aria-label="Ampliar: Planta elétrica de documentação com fiação gerada pelo plugin" class="thumb reveal" data-alt="Planta elétrica de documentação com fiação gerada pelo plugin" data-src="img/plugin-planta.jpg" type="button"><img alt="Planta elétrica de documentação com fiação gerada pelo plugin" loading="lazy" src="img/plugin-planta.jpg"/></button>
-      <button aria-label="Ampliar: Diagrama unifilar gerado pelo plugin a partir do modelo" class="thumb reveal" data-alt="Diagrama unifilar gerado pelo plugin a partir do modelo" data-src="img/plugin-unifilar.jpg" type="button"><img alt="Diagrama unifilar gerado pelo plugin a partir do modelo" loading="lazy" src="img/plugin-unifilar.jpg"/></button>
-      <button aria-label="Ampliar: Projeto de prevenção e combate a incêndio" class="thumb reveal" data-alt="Projeto de prevenção e combate a incêndio" data-src="img/exemplo-avcb-1.jpg" type="button"><img alt="Projeto de prevenção e combate a incêndio" loading="lazy" src="img/exemplo-avcb-1.jpg"/></button>
-    </div>
-    <div class="cta-row">
-      <a class="btn primary" href="https://wa.me/5532984729995?text=Ol%C3%A1%2C%20quero%20receber%20o%20portf%C3%B3lio%20em%20PDF%20da%20MGX." target="_blank" rel="noopener" onclick="return gtag_report_conversion('https://wa.me/5532984729995?text=Ol%C3%A1%2C%20quero%20receber%20o%20portf%C3%B3lio%20em%20PDF%20da%20MGX.');">Pedir o portfólio completo em PDF</a>
-    </div>
-  </div>
-</section>
-
-<!-- ============ COMO TRABALHAMOS ============ -->
-<section class="section white" id="processo">
-  <div class="container">
-    <div class="section-title reveal">
-      <div class="eyebrow">Método</div>
-      <h2>Como trabalhamos</h2>
-    </div>
-    <div class="steps four">
-      <div class="step reveal"><div class="num">1</div><h4>Você manda o que tem</h4><p>Planta, fotos ou o endereço, pelo WhatsApp ou por e-mail.</p></div>
-      <div class="step reveal"><div class="num">2</div><h4>Proposta por escrito</h4><p>Escopo, prazo e valor, com o que entra e o que não entra.</p></div>
-      <div class="step reveal"><div class="num">3</div><h4>Projeto ou inspeção</h4><p>Projeto modelado no Revit. Inspeção em campo, com registro de fotos.</p></div>
-      <div class="step reveal"><div class="num">4</div><h4>Entrega com ART</h4><p>PDF e pranchas impressas, DWG quando você pedir, e ART registrada no CREA.</p></div>
-    </div>
-  </div>
-</section>
-
 <!-- ============ RESPONSÁVEL TÉCNICO ============ -->
 <section class="section white" id="empresa">
   <div class="container">
@@ -371,6 +486,26 @@
   </div>
 </section>
 
+<!-- ============ PERGUNTAS FREQUENTES ============ -->
+<section class="section paper" id="faq">
+  <div class="container">
+    <div class="section-title reveal">
+      <div class="eyebrow">Perguntas frequentes</div>
+      <h2>Antes de pedir o orçamento</h2>
+    </div>
+    <div class="faq">
+      <details class="reveal"><summary>Vocês fazem projeto para outra cidade?</summary><p>Sim. Fazemos os projetos complementares em BIM a distância para Minas Gerais e o Sudeste. Vamos à obra no máximo uma vez, quando ela pede. Quando contratado, também fazemos o pedido de ligação na distribuidora de energia da cidade.</p></details>
+      <details class="reveal"><summary>O que preciso mandar para pedir orçamento?</summary><p>A planta da arquitetura (PDF, DWG ou RVT), a cidade e o tipo de obra. Se já tiver o projeto estrutural, mande junto: o projeto é conferido contra ele.</p></details>
+      <details class="reveal"><summary>Por que fazer o projeto em BIM?</summary><p>Elétrica, hidráulica e incêndio são modelados em 3D no Revit, por cima da estrutura. Se um eletroduto ou tubo bate em viga, isso aparece no projeto, não na obra. A lista de materiais sai do mesmo modelo.</p></details>
+      <details class="reveal"><summary>Vocês acompanham o processo até o AVCB?</summary><p>Sim. No projeto de incêndio, acompanhamos o processo no Corpo de Bombeiros (CBMMG) até sair o AVCB, ou o CLCB nos imóveis de menor risco. O AVCB vale 5 anos. Também instalamos placas de sinalização, extintores e luminárias de emergência.</p></details>
+      <details class="reveal"><summary>E o pedido de ligação na CEMIG?</summary><p>Quando contratado, fazemos o pedido de ligação nova ou de aumento de carga na CEMIG. Acompanhamos até a liberação para montar o padrão de entrada.</p></details>
+      <details class="reveal"><summary>De quanto em quanto tempo o SPDA precisa ser inspecionado?</summary><p>Pela ABNT NBR 5419:2026, a inspeção completa é feita a cada 3 anos na maioria das edificações, como residências, condomínios, comércios e escritórios. É feita todo ano em indústrias com risco de explosão ou atmosfera corrosiva, em regiões litorâneas e em serviços essenciais, como energia, água, telecomunicações e saúde. Fora do prazo, inspecione depois de reforma, ampliação ou mudança de uso do prédio, depois de alteração no próprio para-raios e quando houver suspeita de que um raio atingiu o sistema.</p></details>
+      <details class="reveal"><summary>O projeto sai com ART?</summary><p>Sim. Cada projeto e cada laudo sai com a ART do profissional habilitado para a disciplina, registrada no CREA do estado da obra.</p></details>
+      <details class="reveal"><summary>Em que formato vocês entregam?</summary><p>PDF e pranchas impressas, sempre. DWG quando você pedir.</p></details>
+    </div>
+  </div>
+</section>
+
 <!-- ============ CONTATO ============ -->
 <section class="section paper" id="contato">
   <div class="container">
@@ -402,6 +537,7 @@
   </div>
 </section>
 
+</main>
 <footer>
   <div class="container">
     <div class="foot-grid">
@@ -413,7 +549,7 @@
         <div style="font-size:13px">Responsável técnico: Marcos Andrade Corrêa, CREA-MG 339105</div>
       </div>
       <div>
-        <h4>Serviços</h4>
+        <h2 class="foot-h">Serviços</h2>
         <ul>
           <li><a href="projetos-bim.html">Projetos em BIM (a distância)</a></li>
           <li><a href="projeto-eletrico-juiz-de-fora.html">Projeto elétrico em Juiz de Fora</a></li>
@@ -424,7 +560,7 @@
         </ul>
       </div>
       <div>
-        <h4>Contato</h4>
+        <h2 class="foot-h">Contato</h2>
         <ul>
           <li><a href="portfolio.html">Portfólio em PDF</a></li>
           <li><a href="tel:+5532984729995">(32) 98472-9995</a></li>
