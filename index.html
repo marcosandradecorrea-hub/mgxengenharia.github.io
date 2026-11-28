@@ -12,8 +12,8 @@
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Projeto Estrutural e Complementares em BIM, SPDA e AVCB | MGX Engenharia | Juiz de Fora</title>
-<meta name="description" content="Projeto estrutural, elétrico, hidrossanitário, de incêndio, telecom e SPDA, compatibilizados em BIM. Inspeção e laudo de SPDA e de instalações elétricas em Juiz de Fora. ART em todo projeto."/>
+<title>Projeto Estrutural e Complementares em BIM | MGX Juiz de Fora</title>
+<meta name="description" content="Projeto estrutural, elétrico, hidrossanitário, de incêndio, telecom e SPDA, compatibilizados em BIM. Laudos de SPDA e elétricos em Juiz de Fora, com ART."/>
 <meta name="theme-color" content="#141414"/>
 <link rel="canonical" href="https://www.mgxengenhariasi.com.br/"/>
 <link rel="icon" type="image/png" href="img/mgx-icone.png"/>
@@ -21,15 +21,21 @@
 <meta property="og:type" content="website"/>
 <meta property="og:locale" content="pt_BR"/>
 <meta property="og:site_name" content="MGX Engenharia e Soluções Integradas"/>
-<meta property="og:title" content="Projeto Estrutural e Complementares em BIM, SPDA e AVCB | MGX Engenharia | Juiz de Fora"/>
-<meta property="og:description" content="Projeto estrutural, elétrico, hidrossanitário, de incêndio, telecom e SPDA, compatibilizados em BIM. Inspeção e laudo de SPDA e de instalações elétricas em Juiz de Fora. ART em todo projeto."/>
+<meta property="og:title" content="Projeto Estrutural e Complementares em BIM | MGX Juiz de Fora"/>
+<meta property="og:description" content="Projeto estrutural, elétrico, hidrossanitário, de incêndio, telecom e SPDA, compatibilizados em BIM. Laudos de SPDA e elétricos em Juiz de Fora, com ART."/>
 <meta property="og:url" content="https://www.mgxengenhariasi.com.br/"/>
 <!-- TROCAR: imagem de compartilhamento 1200x630 feita no Canva (og-*.jpg) -->
-<meta property="og:image" content="https://www.mgxengenhariasi.com.br/img/capa-galpao.jpg"/>
+<meta property="og:image" content="https://www.mgxengenhariasi.com.br/img/og/capa-galpao.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
 <meta name="twitter:card" content="summary_large_image"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<!-- revisão 28/11/2026: fontes no próprio site (licença OFL), sem depender do Google Fonts; o título não "pula" ao carregar -->
+<link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin=""/>
+<link rel="preload" href="fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin=""/>
+<style>
+@font-face{font-family:'Archivo';font-style:normal;font-weight:700 800;font-display:swap;src:url(fonts/archivo-latin.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/ibm-plex-sans-latin.woff2) format('woff2')}
+</style>
 <link rel="preload" as="image" type="image/webp" fetchpriority="high" imagesrcset="img/topo/topo-poster-720.webp 720w, img/topo/topo-poster-1200.webp 1200w" imagesizes="(max-width:860px) 92vw, 640px"/>
 <link rel="stylesheet" href="css/site.css"/>
 <script>
@@ -39,7 +45,18 @@
   setTimeout(function(){ if(!window.__revealReady) document.documentElement.classList.remove('js'); }, 3000);
 })();
 </script>
-<script> function gtag_report_conversion(url) {   var callback = function () {     if (typeof(url) != 'undefined') {       window.location = url;     }   };   gtag('event', 'conversion', {       'send_to': 'AW-17968482592/zp1vCLGu0oEcEKCShfhC',       'event_callback': callback   });   return false; } </script>
+<script>
+/* Revisão 28/11/2026: o clique conta no Google Ads (conversão) e no GA4 (clique_whatsapp / clique_telefone) e o link abre
+   normalmente, em nova aba, mesmo com bloqueador de anúncios. */
+function gtag_report_conversion(url) {
+  try {
+    var tipo = String(url).indexOf('tel:') === 0 ? 'telefone' : 'whatsapp';
+    gtag('event', 'conversion', {'send_to': 'AW-17968482592/zp1vCLGu0oEcEKCShfhC', 'transport_type': 'beacon'});
+    gtag('event', 'clique_' + tipo, {'send_to': 'G-09XREDDNE5', 'pagina': location.pathname, 'transport_type': 'beacon'});
+  } catch (e) {}
+  return true;
+}
+</script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -88,6 +105,10 @@
      "closes": "18:00"
     }
    ],
+   "sameAs": [
+    "https://www.instagram.com/mgxengenhariasi/",
+    "https://www.linkedin.com/company/mgxengenhariasi"
+   ],
    "knowsAbout": [
     "Projeto elétrico",
     "BIM",
@@ -109,7 +130,7 @@
      "name": "Vocês fazem projeto para outra cidade?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Sim. Fazemos os projetos complementares em BIM a distância para Minas Gerais e o Sudeste. Vamos à obra no máximo uma vez, quando ela pede. Quando contratado, também fazemos o pedido de ligação na distribuidora de energia da cidade."
+      "text": "Sim. Fazemos os projetos complementares em BIM a distância, para todo o Brasil. Visita à obra só quando o projeto exige, combinada na proposta. Quando contratado, também fazemos o pedido de carga ou de análise do projeto na distribuidora de energia da cidade."
      }
     },
     {
@@ -133,7 +154,7 @@
      "name": "Vocês acompanham o processo até o AVCB?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Sim. No projeto de incêndio, acompanhamos o processo no Corpo de Bombeiros (CBMMG) até sair o AVCB, ou o CLCB nos imóveis de menor risco. O AVCB vale 5 anos. Também instalamos placas de sinalização, extintores e luminárias de emergência."
+      "text": "Sim. No projeto de incêndio, acompanhamos o processo no Corpo de Bombeiros (CBMMG) até sair o AVCB, ou o CLCB nos imóveis de menor risco. O AVCB e o CLCB valem 5 anos (eventos temporários e estruturas provisórias, até 1 ano). Também instalamos placas de sinalização, extintores e luminárias de emergência."
      }
     },
     {
@@ -141,7 +162,7 @@
      "name": "E o pedido de ligação na CEMIG?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Quando contratado, fazemos o pedido de ligação nova ou de aumento de carga na CEMIG. Acompanhamos até a liberação para montar o padrão de entrada."
+      "text": "Quando contratado, fazemos o pedido de carga na CEMIG para ligação nova ou aumento de carga e acompanhamos até a liberação para montar o padrão de entrada. A montagem do padrão e o pedido de vistoria para a ligação ficam com o eletricista da obra ou com o cliente."
      }
     },
     {
@@ -189,7 +210,7 @@
     <div>MGX Engenharia e Soluções Integradas LTDA &nbsp;·&nbsp; CNPJ 47.670.234/0001-00</div>
     <div class="util-right">
       <span>Resp. técnico: <b>CREA-MG 339105</b></span>
-      <a href="tel:+5532984729995">(32) 98472-9995</a>
+      <a href="tel:+5532984729995" onclick="return gtag_report_conversion('tel:+5532984729995');">(32) 98472-9995</a>
     </div>
   </div>
 </div>
@@ -242,7 +263,7 @@
         <h1>Projeto estrutural e complementares, compatibilizados em BIM.</h1>
         <p class="lead">
           Estrutura, elétrica, hidrossanitário, incêndio, telecom e SPDA. Quando contratados juntos, os projetos são reunidos
-          em um modelo 3D e conferidos entre si antes da obra. Atendemos Minas Gerais e o Sudeste a distância. Em Juiz de Fora e
+          em um modelo 3D e conferidos entre si antes da obra. Atendemos todo o Brasil a distância. Em Juiz de Fora e
           região, também fazemos inspeções e laudos.
         </p>
         <div class="cta-row">
@@ -265,9 +286,10 @@
                quando o render ficar pronto e trocar o poster pelo primeiro quadro. Sem rótulo de sistema que não esteja no vídeo.
                Só toca no computador, depois do carregamento, sem "economia de dados" nem "reduzir movimento". -->
           <video class="modelo-video" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"
-                 poster="img/topo/topo-poster-1200.webp" data-webm="img/topo/topo-modelo.webm" data-mp4="img/topo/topo-modelo.mp4"></video>
+                 poster="img/topo/topo-poster-1200.webp" data-webm="img/topo/topo-modelo.webm" data-mp4="img/topo/topo-modelo.mp4"
+                 data-webm-720="img/topo/topo-modelo-720.webm" data-mp4-720="img/topo/topo-modelo-720.mp4"></video>
         </div>
-        <figcaption>Modelo 3D da estrutura de concreto de uma residência.</figcaption>
+        <figcaption>Estrutura, hidrossanitário, elétrica, SPDA, incêndio e telecom no mesmo modelo 3D. Obra real, sem identificação do cliente.</figcaption>
       </figure>
     </div>
   </div>
@@ -282,10 +304,10 @@
     </div>
     <div class="serv">
       <div class="reveal">
-        <h3>Projetos · Minas Gerais e Sudeste</h3>
+        <h3>Projetos · todo o Brasil</h3>
         <ul>
           <li><a href="projeto-estrutural-e-complementares-juiz-de-fora.html"><b>Projeto estrutural</b><i>Concreto armado: fundações, superestrutura, pranchas de formas e de armação, com ART de engenheiro civil.</i></a></li>
-          <li><a href="projeto-eletrico-juiz-de-fora.html"><b>Projeto elétrico</b><i>Quadros, circuitos, iluminação, tomadas e padrão de entrada. Quando contratado, o pedido de ligação ou de aumento de carga na CEMIG.</i></a></li>
+          <li><a href="projeto-eletrico-juiz-de-fora.html"><b>Projeto elétrico</b><i>Quadros, circuitos, iluminação, tomadas e padrão de entrada. Quando contratado, o pedido de carga na CEMIG para ligação nova ou aumento de carga.</i></a></li>
           <li><a href="projetos-bim.html#hidro"><b>Projeto hidrossanitário</b><i>Água fria, esgoto e águas pluviais; água quente, quando contratada.</i></a></li>
           <li><a href="avcb.html"><b>Projeto de incêndio</b><i>Regularização no Corpo de Bombeiros Militar de Minas Gerais, com acompanhamento até o AVCB ou o CLCB, conforme o enquadramento da edificação.</i></a></li>
           <li><a href="projetos-bim.html#telecom"><b>Telecom e CFTV</b><i>Pontos de dados, TV e câmeras, com a infraestrutura seca (eletrodutos e caixas).</i></a></li>
@@ -299,7 +321,7 @@
           <li><a href="spda.html"><b>Laudo de SPDA</b><i>Inspeção do sistema e medição de continuidade das ligações, com relatório fotográfico e ART.</i></a></li>
           <li><a href="laudo-eletrico.html"><b>Laudo das instalações elétricas</b><i>Inspeção conforme a ABNT NBR 5410:2004, com medições, lista de não conformidades por prioridade e ART.</i></a></li>
           <li><a href="projeto-eletrico-juiz-de-fora.html#cemig"><b>Pedido de carga na CEMIG</b><i>Ligação nova ou aumento de carga, acompanhado até a liberação para montar o padrão, quando contratado.</i></a></li>
-          <li><a href="avcb.html"><b>Instalação</b><i>SPDA, placas de sinalização, extintores e luminárias de emergência.</i></a></li>
+          <li><a href="avcb.html#execucao"><b>Instalação</b><i>SPDA, placas de sinalização, extintores e luminárias de emergência.</i></a></li>
         </ul>
         <p class="obs">Medições com multímetro, terrômetro e miliohmímetro próprios.</p>
       </div>
@@ -362,19 +384,19 @@
       </article>
       <article class="proj reveal">
         <button class="proj-img fit" type="button" data-src="img/incendio-proj-isometrico-hidrantes.jpg" data-alt="Isométrico da rede de hidrantes de um prédio residencial, do reservatório ao hidrante de recalque" aria-label="Ampliar: Isométrico da rede de hidrantes de um prédio residencial, do reservatório ao hidrante de recalque"><img alt="Isométrico da rede de hidrantes de um prédio residencial, do reservatório ao hidrante de recalque" loading="lazy" src="img/incendio-proj-isometrico-hidrantes.jpg"/></button>
-        <div class="proj-body"><h3>Prédio residencial</h3><dl><dt>Porte</dt><dd>Prumada com 9 hidrantes, do reservatório ao hidrante de recalque</dd><dt>Projetos</dt><dd>Incêndio, com acompanhamento até o AVCB</dd></dl></div>
+        <div class="proj-body"><h3>Prédio residencial</h3><dl><dt>Rede</dt><dd>9 hidrantes, do reservatório ao hidrante de recalque</dd><dt>Projetos</dt><dd>Incêndio, com acompanhamento até o AVCB</dd></dl></div>
       </article>
     </div>
     <h3 class="mais-tit reveal">Mais imagens</h3>
     <div class="gallery" id="gallery">
-      <button aria-label="Ampliar: Residência em corte, com pontos elétricos, hidráulica e telecom" class="thumb reveal" data-alt="Residência em corte, com pontos elétricos, hidráulica e telecom" data-src="img/residencia-maquete.jpg" type="button"><img alt="Residência em corte, com pontos elétricos, hidráulica e telecom" loading="lazy" src="img/residencia-maquete.jpg"/></button>
-      <button aria-label="Ampliar: Instalação elétrica de residência modelada dentro da estrutura de concreto translúcida" class="thumb reveal" data-alt="Instalação elétrica de residência modelada dentro da estrutura de concreto translúcida" data-src="img/bim-eletrico-na-estrutura.jpg" type="button"><img alt="Instalação elétrica de residência modelada dentro da estrutura de concreto translúcida" loading="lazy" src="img/bim-eletrico-na-estrutura.jpg"/></button>
-      <button aria-label="Ampliar: Estrutura de concreto recebida em IFC e usada como base do projeto elétrico" class="thumb reveal" data-alt="Estrutura de concreto recebida em IFC e usada como base do projeto elétrico" data-src="img/bim-ifc-estrutura.jpg" type="button"><img alt="Estrutura de concreto recebida em IFC e usada como base do projeto elétrico" loading="lazy" src="img/bim-ifc-estrutura.jpg"/></button>
-      <button aria-label="Ampliar: SPDA de galpão em 3D: captação, descidas e aterramento" class="thumb reveal" data-alt="SPDA de galpão em 3D: captação, descidas e aterramento" data-src="img/spda-galpao.jpg" type="button"><img alt="SPDA de galpão em 3D: captação, descidas e aterramento" loading="lazy" src="img/spda-galpao.jpg"/></button>
-      <button aria-label="Ampliar: Telecom e CFTV: rack, eletrocalha e câmeras" class="thumb reveal" data-alt="Telecom e CFTV: rack, eletrocalha e câmeras" data-src="img/telecom-cftv-galpao.jpg" type="button"><img alt="Telecom e CFTV: rack, eletrocalha e câmeras" loading="lazy" src="img/telecom-cftv-galpao.jpg"/></button>
-      <button aria-label="Ampliar: Planta elétrica de documentação com fiação gerada pelo plugin" class="thumb reveal" data-alt="Planta elétrica de documentação com fiação gerada pelo plugin" data-src="img/plugin-planta.jpg" type="button"><img alt="Planta elétrica de documentação com fiação gerada pelo plugin" loading="lazy" src="img/plugin-planta.jpg"/></button>
-      <button aria-label="Ampliar: Projeto hidrossanitário em 3D, com reservatórios, aquecedor e tubulações" class="thumb reveal" data-alt="Projeto hidrossanitário em 3D, com reservatórios, aquecedor e tubulações" data-src="img/hidrossanitario.jpg" type="button"><img alt="Projeto hidrossanitário em 3D, com reservatórios, aquecedor e tubulações" loading="lazy" src="img/hidrossanitario.jpg"/></button>
-      <button aria-label="Ampliar: Projeto de prevenção e combate a incêndio" class="thumb reveal" data-alt="Projeto de prevenção e combate a incêndio" data-src="img/exemplo-avcb-1.jpg" type="button"><img alt="Projeto de prevenção e combate a incêndio" loading="lazy" src="img/exemplo-avcb-1.jpg"/></button>
+      <button aria-label="Ampliar: Residência em corte, com pontos elétricos, hidráulica e telecom" class="thumb reveal" data-alt="Residência em corte, com pontos elétricos, hidráulica e telecom" data-src="img/residencia-maquete.jpg" type="button"><img alt="Residência em corte, com pontos elétricos, hidráulica e telecom" loading="lazy" src="img/residencia-maquete.jpg" width="1600" height="1039" srcset="img/m/residencia-maquete.jpg 800w, img/residencia-maquete.jpg 1600w" sizes="(max-width:620px) 46vw, 300px"/></button>
+      <button aria-label="Ampliar: Instalação elétrica de residência modelada dentro da estrutura de concreto translúcida" class="thumb reveal" data-alt="Instalação elétrica de residência modelada dentro da estrutura de concreto translúcida" data-src="img/bim-eletrico-na-estrutura.jpg" type="button"><img alt="Instalação elétrica de residência modelada dentro da estrutura de concreto translúcida" loading="lazy" src="img/bim-eletrico-na-estrutura.jpg" width="1600" height="1355" srcset="img/m/bim-eletrico-na-estrutura.jpg 800w, img/bim-eletrico-na-estrutura.jpg 1600w" sizes="(max-width:620px) 46vw, 300px"/></button>
+      <button aria-label="Ampliar: Estrutura de concreto recebida em IFC e usada como base do projeto elétrico" class="thumb reveal" data-alt="Estrutura de concreto recebida em IFC e usada como base do projeto elétrico" data-src="img/bim-ifc-estrutura.jpg" type="button"><img alt="Estrutura de concreto recebida em IFC e usada como base do projeto elétrico" loading="lazy" src="img/bim-ifc-estrutura.jpg" width="1600" height="1438" srcset="img/m/bim-ifc-estrutura.jpg 800w, img/bim-ifc-estrutura.jpg 1600w" sizes="(max-width:620px) 46vw, 300px"/></button>
+      <button aria-label="Ampliar: SPDA de galpão em 3D: captação, descidas e aterramento" class="thumb reveal" data-alt="SPDA de galpão em 3D: captação, descidas e aterramento" data-src="img/spda-galpao.jpg" type="button"><img alt="SPDA de galpão em 3D: captação, descidas e aterramento" loading="lazy" src="img/spda-galpao.jpg" width="1600" height="952" srcset="img/m/spda-galpao.jpg 800w, img/spda-galpao.jpg 1600w" sizes="(max-width:620px) 46vw, 300px"/></button>
+      <button aria-label="Ampliar: Telecom e CFTV: rack, eletrocalha e câmeras" class="thumb reveal" data-alt="Telecom e CFTV: rack, eletrocalha e câmeras" data-src="img/telecom-cftv-galpao.jpg" type="button"><img alt="Telecom e CFTV: rack, eletrocalha e câmeras" loading="lazy" src="img/telecom-cftv-galpao.jpg" width="1600" height="1446" srcset="img/m/telecom-cftv-galpao.jpg 800w, img/telecom-cftv-galpao.jpg 1600w" sizes="(max-width:620px) 46vw, 300px"/></button>
+      <button aria-label="Ampliar: Planta elétrica de documentação com fiação gerada pelo plugin" class="thumb reveal" data-alt="Planta elétrica de documentação com fiação gerada pelo plugin" data-src="img/plugin-planta.jpg" type="button"><img alt="Planta elétrica de documentação com fiação gerada pelo plugin" loading="lazy" src="img/plugin-planta.jpg" width="1100" height="1600" srcset="img/m/plugin-planta.jpg 800w, img/plugin-planta.jpg 1100w" sizes="(max-width:620px) 46vw, 300px"/></button>
+      <button aria-label="Ampliar: Projeto hidrossanitário em 3D, com reservatórios, aquecedor e tubulações" class="thumb reveal" data-alt="Projeto hidrossanitário em 3D, com reservatórios, aquecedor e tubulações" data-src="img/hidrossanitario.jpg" type="button"><img alt="Projeto hidrossanitário em 3D, com reservatórios, aquecedor e tubulações" loading="lazy" src="img/hidrossanitario.jpg" width="1600" height="980" srcset="img/m/hidrossanitario.jpg 800w, img/hidrossanitario.jpg 1600w" sizes="(max-width:620px) 46vw, 300px"/></button>
+      <button aria-label="Ampliar: Projeto de prevenção e combate a incêndio" class="thumb reveal" data-alt="Projeto de prevenção e combate a incêndio" data-src="img/exemplo-avcb-1.jpg" type="button"><img alt="Projeto de prevenção e combate a incêndio" loading="lazy" src="img/exemplo-avcb-1.jpg" width="1220" height="865" srcset="img/m/exemplo-avcb-1.jpg 800w, img/exemplo-avcb-1.jpg 1220w" sizes="(max-width:620px) 46vw, 300px"/></button>
     </div>
     <div class="cta-row">
       <a class="btn outline" href="portfolio.html">Portfólio completo</a>
@@ -442,12 +464,17 @@
         <h2>Responsabilidade técnica</h2>
         <p class="lead" style="color:var(--muted); margin-top:16px">
           A MGX Engenharia e Soluções Integradas, de Juiz de Fora, faz projeto estrutural e complementares, inspeções e laudos.
-          O responsável técnico é o engenheiro eletricista Marcos Andrade Corrêa, que acompanha cada projeto e cada laudo, do
-          primeiro contato à entrega.
+          O quadro técnico reúne engenheiro eletricista e engenheiro civil, todos com registro no CREA.
         </p>
         <p style="color:var(--muted); font-size:15.5px">
-          Os projetos estrutural, de incêndio e hidrossanitário são feitos pelo corpo técnico da empresa, com ART do profissional
-          habilitado para cada disciplina. Quem responde no WhatsApp é a equipe que vai fazer o trabalho.
+          Cada projeto é assinado pelo profissional com atribuição para aquela disciplina, com ART própria:
+        </p>
+        <ul style="color:var(--muted); font-size:15.5px; margin:8px 0 0 18px; line-height:1.6">
+          <li><b>Elétrico, SPDA, telecom, laudos das instalações elétricas e a parte elétrica do projeto de incêndio</b> (iluminação de emergência, alarme e detecção): engenheiro eletricista Marcos Andrade Corrêa.</li>
+          <li><b>Estrutural, hidrossanitário e projeto de incêndio (PSCIP):</b> engenheiro civil do quadro técnico da empresa.</li>
+        </ul>
+        <p style="color:var(--muted); font-size:15.5px">
+          A coordenação e a compatibilização entre os projetos ficam com a MGX, no mesmo modelo, do primeiro contato à entrega.
         </p>
       </div>
       <aside class="rt reveal">
@@ -460,6 +487,7 @@
           <dt>Empresa</dt><dd>MGX Engenharia e Soluções Integradas LTDA</dd>
           <dt>CNPJ</dt><dd>47.670.234/0001-00</dd>
           <dt>CREA da empresa</dt><dd>0001834320</dd>
+          <dt>Quadro técnico</dt><dd>Engenheiro eletricista e engenheiro civil</dd>
         </dl>
         <p class="note" style="color:var(--muted-dark)">
           Projetos e laudos saem com a Anotação de Responsabilidade Técnica (ART) registrada no CREA, que qualquer
@@ -477,11 +505,11 @@
       <h2>Perguntas frequentes</h2>
     </div>
     <div class="faq">
-      <details class="reveal"><summary>Vocês fazem projeto para outra cidade?</summary><p>Sim. Fazemos os projetos complementares em BIM a distância para Minas Gerais e o Sudeste. Vamos à obra no máximo uma vez, quando ela pede. Quando contratado, também fazemos o pedido de ligação na distribuidora de energia da cidade.</p></details>
+      <details class="reveal"><summary>Vocês fazem projeto para outra cidade?</summary><p>Sim. Fazemos os projetos complementares em BIM a distância, para todo o Brasil. Visita à obra só quando o projeto exige, combinada na proposta. Quando contratado, também fazemos o pedido de carga ou de análise do projeto na distribuidora de energia da cidade.</p></details>
       <details class="reveal"><summary>O que preciso mandar para pedir orçamento?</summary><p>A planta da arquitetura (PDF, DWG ou RVT), a cidade e o tipo de obra. Se já tiver o projeto estrutural, mande junto: o projeto é conferido contra ele.</p></details>
       <details class="reveal"><summary>Por que fazer o projeto em BIM?</summary><p>Elétrica, hidráulica e incêndio são modelados em 3D no Revit sobre o modelo da estrutura. Interferências com vigas e pilares aparecem e são resolvidas no projeto; furo em viga, só com a verificação do projeto estrutural. A lista de materiais sai do mesmo modelo.</p></details>
-      <details class="reveal"><summary>Vocês acompanham o processo até o AVCB?</summary><p>Sim. No projeto de incêndio, acompanhamos o processo no Corpo de Bombeiros (CBMMG) até sair o AVCB, ou o CLCB nos imóveis de menor risco. O AVCB vale 5 anos. Também instalamos placas de sinalização, extintores e luminárias de emergência.</p></details>
-      <details class="reveal"><summary>E o pedido de ligação na CEMIG?</summary><p>Quando contratado, fazemos o pedido de ligação nova ou de aumento de carga na CEMIG. Acompanhamos até a liberação para montar o padrão de entrada.</p></details>
+      <details class="reveal"><summary>Vocês acompanham o processo até o AVCB?</summary><p>Sim. No projeto de incêndio, acompanhamos o processo no Corpo de Bombeiros (CBMMG) até sair o AVCB, ou o CLCB nos imóveis de menor risco. O AVCB e o CLCB valem 5 anos (eventos temporários e estruturas provisórias, até 1 ano). Também instalamos placas de sinalização, extintores e luminárias de emergência.</p></details>
+      <details class="reveal"><summary>E o pedido de ligação na CEMIG?</summary><p>Quando contratado, fazemos o pedido de carga na CEMIG para ligação nova ou aumento de carga e acompanhamos até a liberação para montar o padrão de entrada. A montagem do padrão e o pedido de vistoria para a ligação ficam com o eletricista da obra ou com o cliente.</p></details>
       <details class="reveal"><summary>De quanto em quanto tempo o SPDA precisa ser inspecionado?</summary><p>Pela ABNT NBR 5419:2026, a inspeção completa é feita a cada 3 anos na maioria das edificações, como residências, condomínios, comércios e escritórios. É feita todo ano em indústrias com risco de explosão ou atmosfera corrosiva, em regiões litorâneas e em serviços essenciais, como energia, água, telecomunicações e saúde. Fora do prazo, inspecione depois de reforma, ampliação ou mudança de uso do prédio, depois de alteração no próprio para-raios e quando houver suspeita de que um raio atingiu o sistema.</p></details>
       <details class="reveal"><summary>Vocês fazem o projeto estrutural?</summary><p>Sim. Projeto em concreto armado, com fundações, formas, armação e ART de engenheiro civil. Quando os complementares são feitos junto, a estrutura serve de base para a compatibilização.</p></details>
       <details class="reveal"><summary>O projeto sai com ART?</summary><p>Sim. Cada projeto e cada laudo sai com a ART do profissional habilitado para a disciplina, registrada no CREA do estado da obra.</p></details>
@@ -497,7 +525,7 @@
       <div>
         <div class="eyebrow" style="color:var(--brand)">Contato</div>
         <h2 style="color:#fff">Orçamento</h2>
-        <p style="color:var(--muted-dark); font-size:16.5px; margin:12px 0 0">Mande pelo WhatsApp a cidade, o tipo de obra e a planta, se tiver. Respondemos com escopo, prazo e valor por escrito.</p>
+        <p style="color:var(--muted-dark); font-size:16.5px; margin:12px 0 0">Mande pelo WhatsApp a cidade, o tipo de obra e a planta, se tiver. O orçamento sai no mesmo dia, com escopo, prazo e valor por escrito.</p>
         <div class="cta-row">
           <a class="btn primary" href="https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" onclick="return gtag_report_conversion('https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20quero%20um%20or%C3%A7amento.');">Chamar no WhatsApp</a>
           <a class="btn ghost" href="tel:+5532984729995" onclick="return gtag_report_conversion('tel:+5532984729995');">Ligar</a>
@@ -511,10 +539,10 @@
           <span class="ci-ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span class="ci-txt"><small>E-mail</small><b class="js-mail-txt">contato@mgxengenhariasi.com.br</b></span>
         </a>
         <div class="contact-item" style="cursor:default">
-          <span class="ci-ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span class="ci-txt"><small>Escritório</small><b>Rua Visconde de Mauá, 620 · Juiz de Fora/MG</b></span>
+          <span class="ci-ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span class="ci-txt"><small>Escritório</small><b>Rua Visconde de Mauá, 620 · CEP 36015-260 · Juiz de Fora/MG</b></span>
         </div>
         <div class="contact-item" style="cursor:default">
-          <span class="ci-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="ci-txt"><small>Atendimento</small><b>Segunda a sexta, das 8h às 18h. Respondemos rápido, inclusive fora do horário.</b></span>
+          <span class="ci-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="ci-txt"><small>Atendimento</small><b>Segunda a sexta, das 8h às 18h.</b></span>
         </div>
       </div>
     </div>
@@ -526,10 +554,10 @@
   <div class="container">
     <div class="foot-grid">
       <div>
-        <img alt="MGX Engenharia e Soluções Integradas" loading="lazy" src="img/mgx-logo.png"/>
+        <img alt="MGX Engenharia e Soluções Integradas" loading="lazy" src="img/mgx-logo-rodape.png" width="256" height="90"/>
         <div style="color:rgba(255,255,255,.72)">MGX Engenharia e Soluções Integradas LTDA</div>
         <div style="margin-top:8px; font-size:13px">CNPJ 47.670.234/0001-00 · CREA-MG 0001834320</div>
-        <div style="font-size:13px">Rua Visconde de Mauá, 620 · Juiz de Fora/MG</div>
+        <div style="font-size:13px">Rua Visconde de Mauá, 620 · CEP 36015-260 · Juiz de Fora/MG</div>
         <div style="font-size:13px">Responsável técnico: Marcos Andrade Corrêa, CREA-MG 339105</div>
       </div>
       <div>
@@ -547,7 +575,9 @@
         <h2 class="foot-h">Contato</h2>
         <ul>
           <li><a href="portfolio.html">Portfólio em PDF</a></li>
-          <li><a href="tel:+5532984729995">(32) 98472-9995</a></li>
+          <li><a href="tel:+5532984729995" onclick="return gtag_report_conversion('tel:+5532984729995');">(32) 98472-9995</a></li>
+          <li><a href="https://www.instagram.com/mgxengenhariasi/" target="_blank" rel="noopener">Instagram @mgxengenhariasi</a></li>
+          <li><a href="https://www.linkedin.com/company/mgxengenhariasi" target="_blank" rel="noopener">LinkedIn</a></li>
           <li><a class="js-mail js-mail-txt" href="mailto:contato@mgxengenhariasi.com.br">contato@mgxengenhariasi.com.br</a></li>
           <li><a href="https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" onclick="return gtag_report_conversion('https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20quero%20um%20or%C3%A7amento.');">WhatsApp</a></li>
           <li>Segunda a sexta, das 8h às 18h</li>

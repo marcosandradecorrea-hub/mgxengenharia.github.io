@@ -25,11 +25,17 @@
 <meta property="og:description" content="Projeto elétrico residencial e comercial em Juiz de Fora, modelado em 3D no Revit, com pedido de carga na CEMIG e ART do CREA-MG. Orçamento no WhatsApp."/>
 <meta property="og:url" content="https://www.mgxengenhariasi.com.br/projeto-eletrico-juiz-de-fora.html"/>
 <!-- TROCAR: imagem de compartilhamento 1200x630 feita no Canva (og-*.jpg) -->
-<meta property="og:image" content="https://www.mgxengenhariasi.com.br/img/residencia-maquete.jpg"/>
+<meta property="og:image" content="https://www.mgxengenhariasi.com.br/img/og/residencia-maquete.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
 <meta name="twitter:card" content="summary_large_image"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<!-- revisão 28/11/2026: fontes no próprio site (licença OFL), sem depender do Google Fonts; o título não "pula" ao carregar -->
+<link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin=""/>
+<link rel="preload" href="fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin=""/>
+<style>
+@font-face{font-family:'Archivo';font-style:normal;font-weight:700 800;font-display:swap;src:url(fonts/archivo-latin.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/ibm-plex-sans-latin.woff2) format('woff2')}
+</style>
 <link rel="stylesheet" href="css/site.css"/>
 <script>
 (function(){
@@ -38,7 +44,18 @@
   setTimeout(function(){ if(!window.__revealReady) document.documentElement.classList.remove('js'); }, 3000);
 })();
 </script>
-<script> function gtag_report_conversion(url) {   var callback = function () {     if (typeof(url) != 'undefined') {       window.location = url;     }   };   gtag('event', 'conversion', {       'send_to': 'AW-17968482592/zp1vCLGu0oEcEKCShfhC',       'event_callback': callback   });   return false; } </script>
+<script>
+/* Revisão 28/11/2026: o clique conta no Google Ads (conversão) e no GA4 (clique_whatsapp / clique_telefone) e o link abre
+   normalmente, em nova aba, mesmo com bloqueador de anúncios. */
+function gtag_report_conversion(url) {
+  try {
+    var tipo = String(url).indexOf('tel:') === 0 ? 'telefone' : 'whatsapp';
+    gtag('event', 'conversion', {'send_to': 'AW-17968482592/zp1vCLGu0oEcEKCShfhC', 'transport_type': 'beacon'});
+    gtag('event', 'clique_' + tipo, {'send_to': 'G-09XREDDNE5', 'pagina': location.pathname, 'transport_type': 'beacon'});
+  } catch (e) {}
+  return true;
+}
+</script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -55,6 +72,7 @@
    "streetAddress": "Rua Visconde de Mauá, 620",
    "addressLocality": "Juiz de Fora",
    "addressRegion": "MG",
+   "postalCode": "36015-260",
    "addressCountry": "BR"
   }
  },
@@ -73,7 +91,7 @@
     <div>MGX Engenharia e Soluções Integradas LTDA &nbsp;·&nbsp; CNPJ 47.670.234/0001-00</div>
     <div class="util-right">
       <span>Resp. técnico: <b>CREA-MG 339105</b></span>
-      <a href="tel:+5532984729995">(32) 98472-9995</a>
+      <a href="tel:+5532984729995" onclick="return gtag_report_conversion('tel:+5532984729995');">(32) 98472-9995</a>
     </div>
   </div>
 </div>
@@ -121,9 +139,9 @@
   <div class="container">
     <div class="hero-grid">
       <div>
-        <div class="kicker"><span class="dot"></span> Juiz de Fora e região</div>
+        <div class="kicker">Juiz de Fora e região</div>
         <h1>Projeto elétrico em Juiz de Fora, em <em>3D</em> e com ART.</h1>
-        <p class="lead">Casa, loja ou prédio em JF e região. Fazemos o projeto no Revit, compatibilizado com a estrutura, e cuidamos do pedido de carga na CEMIG.</p>
+        <p class="lead">Casa, loja ou prédio em JF e região. Fazemos o projeto no Revit, compatibilizado com a estrutura, e, quando contratado, o pedido de carga na CEMIG.</p>
         <div class="cta-row">
           <a class="btn primary" href="https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20quero%20or%C3%A7amento%20de%20projeto%20el%C3%A9trico%20em%20Juiz%20de%20Fora." target="_blank" rel="noopener" onclick="return gtag_report_conversion('https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20quero%20or%C3%A7amento%20de%20projeto%20el%C3%A9trico%20em%20Juiz%20de%20Fora.');">Orçamento pelo WhatsApp</a>
           <a class="btn ghost" href="#entrega">Ver exemplos</a>
@@ -132,7 +150,7 @@
         <!-- TROCAR: pôr o link do Perfil da Empresa no Google na nota acima, quando o Marcos passar o link curto -->
       </div>
       <aside class="hero-photo land">
-        <img alt="Maquete de residência cortada no térreo, com pontos elétricos, hidráulica e telecom" fetchpriority="high" src="img/residencia-maquete.jpg"/>
+        <img alt="Maquete de residência cortada no térreo, com pontos elétricos, hidráulica e telecom" fetchpriority="high" src="img/residencia-maquete.jpg" width="1600" height="1039" srcset="img/m/residencia-maquete.jpg 800w, img/residencia-maquete.jpg 1600w" sizes="(max-width:860px) 92vw, 560px"/>
         <div class="photo-chip"><b>Projeto em 3D</b><span>Residência com todas as instalações</span></div>
       </aside>
     </div>
@@ -145,33 +163,33 @@
     <div class="split">
       <div class="reveal">
         <div class="eyebrow">O que você recebe</div>
-        <h2>Tudo o que a obra e a CEMIG pedem.</h2>
+        <h2>O que vai na entrega</h2>
         <ul class="deliver">
           <li>Plantas de pontos, circuitos e infraestrutura.</li>
           <li>Quadros de cargas com o cálculo de demanda.</li>
-          <li>Diagramas unifilares.</li>
+          <li>Diagramas unifilares e dimensionamento dos circuitos conforme a ABNT NBR 5410:2004.</li>
           <li>Detalhes de montagem.</li>
           <li>Memorial descritivo e lista de materiais.</li>
           <li>Padrão de entrada conforme as normas de distribuição da CEMIG (ND 5.1 ou ND 5.2).</li>
-          <li>Pedido de carga na CEMIG.</li>
+          <li>Pedido de carga na CEMIG, quando contratado.</li>
           <li>ART.</li>
         </ul>
         <p class="smallprint">Entrega em PDF e em pranchas impressas. DWG quando solicitado.</p>
       </div>
       <div class="reveal">
         <figure class="shot reveal">
-          <button class="shot-img" type="button" data-src="img/bim-corte-laje.jpg" data-alt="Corte 3D na laje com eletrodutos e caixas" aria-label="Ampliar: Corte 3D na laje com eletrodutos e caixas"><img alt="Corte 3D na laje com eletrodutos e caixas" loading="lazy" src="img/bim-corte-laje.jpg"/></button>
+          <button class="shot-img" type="button" data-src="img/bim-corte-laje.jpg" data-alt="Corte 3D na laje com eletrodutos e caixas" aria-label="Ampliar: Corte 3D na laje com eletrodutos e caixas"><img alt="Corte 3D na laje com eletrodutos e caixas" loading="lazy" src="img/bim-corte-laje.jpg" width="1600" height="1094" srcset="img/m/bim-corte-laje.jpg 800w, img/bim-corte-laje.jpg 1600w" sizes="(max-width:860px) 92vw, 560px"/></button>
           <figcaption><b>Corte na laje</b>Eletrodutos e caixas no lugar certo antes da concretagem.</figcaption>
         </figure>
       </div>
     </div>
     <div class="shots two" style="margin-top:20px">
         <figure class="shot reveal">
-          <button class="shot-img fit" type="button" data-src="img/plugin-quadro-cargas.jpg" data-alt="Quadro de cargas gerado no template próprio, com demanda pelos fatores da CEMIG" aria-label="Ampliar: Quadro de cargas gerado no template próprio, com demanda pelos fatores da CEMIG"><img alt="Quadro de cargas gerado no template próprio, com demanda pelos fatores da CEMIG" loading="lazy" src="img/plugin-quadro-cargas.jpg"/></button>
+          <button class="shot-img fit" type="button" data-src="img/plugin-quadro-cargas.jpg" data-alt="Quadro de cargas gerado no template próprio, com demanda pelos fatores da CEMIG" aria-label="Ampliar: Quadro de cargas gerado no template próprio, com demanda pelos fatores da CEMIG"><img alt="Quadro de cargas gerado no template próprio, com demanda pelos fatores da CEMIG" loading="lazy" src="img/plugin-quadro-cargas.jpg" width="1600" height="1009" srcset="img/m/plugin-quadro-cargas.jpg 800w, img/plugin-quadro-cargas.jpg 1600w" sizes="(max-width:860px) 92vw, 560px"/></button>
           <figcaption><b>Quadro de cargas</b>Com a demanda pelos fatores da CEMIG.</figcaption>
         </figure>
         <figure class="shot reveal">
-          <button class="shot-img fit" type="button" data-src="img/plugin-unifilar.jpg" data-alt="Diagrama unifilar gerado pelo plugin" aria-label="Ampliar: Diagrama unifilar gerado pelo plugin"><img alt="Diagrama unifilar gerado pelo plugin" loading="lazy" src="img/plugin-unifilar.jpg"/></button>
+          <button class="shot-img fit" type="button" data-src="img/plugin-unifilar.jpg" data-alt="Diagrama unifilar gerado pelo plugin" aria-label="Ampliar: Diagrama unifilar gerado pelo plugin"><img alt="Diagrama unifilar gerado pelo plugin" loading="lazy" src="img/plugin-unifilar.jpg" width="1600" height="759" srcset="img/m/plugin-unifilar.jpg 800w, img/plugin-unifilar.jpg 1600w" sizes="(max-width:860px) 92vw, 560px"/></button>
           <figcaption><b>Diagrama unifilar</b>Gerado dos circuitos do modelo.</figcaption>
         </figure>
     </div>
@@ -183,14 +201,14 @@
     <div class="split even">
       <div class="reveal">
         <div class="eyebrow">Pedido de carga</div>
-        <h2>Pedido de carga na CEMIG sem dor de cabeça.</h2>
+        <h2>Pedido de carga na CEMIG</h2>
         <ul class="deliver">
           <li>Fazemos o pedido de carga na CEMIG com a ART do engenheiro responsável.</li>
           <li>Preparamos a procuração, o termo de opção e a planta de situação. Você só assina e envia os seus documentos.</li>
           <li>Protocolamos o pedido na CEMIG e acompanhamos até a liberação para montar o padrão de entrada.</li>
           <li>Se a rede do local precisar de obra, a CEMIG informa o orçamento e explicamos cada passo.</li>
         </ul>
-        <p class="smallprint">A montagem do padrão e o pedido de ligação ficam com o eletricista da obra.</p>
+        <p class="smallprint">A montagem do padrão de entrada e o pedido de vistoria para a ligação ficam com o eletricista da obra ou com o cliente.</p>
         <div class="cta-row"><a class="btn dark" href="https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20quero%20or%C3%A7amento%20de%20projeto%20el%C3%A9trico%20em%20Juiz%20de%20Fora." target="_blank" rel="noopener" onclick="return gtag_report_conversion('https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20quero%20or%C3%A7amento%20de%20projeto%20el%C3%A9trico%20em%20Juiz%20de%20Fora.');">Falar sobre o meu pedido</a></div>
       </div>
       <div class="reveal">
@@ -206,23 +224,41 @@
     <div class="section-title reveal">
       <div class="eyebrow">Por que BIM faz diferença na obra</div>
       <h2>O projeto já sai conferido com a estrutura.</h2>
-      <p>Recebemos o IFC do calculista e modelamos a elétrica dentro dele. Eletroduto que bate em viga aparece na tela, não na obra.</p>
+      <p>Recebemos o IFC do calculista e modelamos a elétrica dentro dele. Eletrodutos e caixas são conferidos contra vigas e pilares no modelo 3D, antes da obra.</p>
     </div>
     <div class="shots">
       <figure class="shot reveal">
-          <button class="shot-img" type="button" data-src="img/bim-ifc-estrutura.jpg" data-alt="Estrutura de concreto recebida em IFC e usada como base do projeto elétrico" aria-label="Ampliar: Estrutura de concreto recebida em IFC e usada como base do projeto elétrico"><img alt="Estrutura de concreto recebida em IFC e usada como base do projeto elétrico" loading="lazy" src="img/bim-ifc-estrutura.jpg"/></button>
+          <button class="shot-img" type="button" data-src="img/bim-ifc-estrutura.jpg" data-alt="Estrutura de concreto recebida em IFC e usada como base do projeto elétrico" aria-label="Ampliar: Estrutura de concreto recebida em IFC e usada como base do projeto elétrico"><img alt="Estrutura de concreto recebida em IFC e usada como base do projeto elétrico" loading="lazy" src="img/bim-ifc-estrutura.jpg" width="1600" height="1438" srcset="img/m/bim-ifc-estrutura.jpg 800w, img/bim-ifc-estrutura.jpg 1600w" sizes="(max-width:860px) 92vw, 560px"/></button>
           <figcaption><b>Estrutura como base</b>O modelo do calculista entra no projeto.</figcaption>
         </figure>
         <figure class="shot reveal">
-          <button class="shot-img" type="button" data-src="img/bim-eletrica-x-estrutura.jpg" data-alt="Eletrodutos em laranja compatibilizados com a estrutura em azul, no Revit" aria-label="Ampliar: Eletrodutos em laranja compatibilizados com a estrutura em azul, no Revit"><img alt="Eletrodutos em laranja compatibilizados com a estrutura em azul, no Revit" loading="lazy" src="img/bim-eletrica-x-estrutura.jpg"/></button>
+          <button class="shot-img" type="button" data-src="img/bim-eletrica-x-estrutura.jpg" data-alt="Eletrodutos em laranja compatibilizados com a estrutura em azul, no Revit" aria-label="Ampliar: Eletrodutos em laranja compatibilizados com a estrutura em azul, no Revit"><img alt="Eletrodutos em laranja compatibilizados com a estrutura em azul, no Revit" loading="lazy" src="img/bim-eletrica-x-estrutura.jpg" width="1600" height="1355" srcset="img/m/bim-eletrica-x-estrutura.jpg 800w, img/bim-eletrica-x-estrutura.jpg 1600w" sizes="(max-width:860px) 92vw, 560px"/></button>
           <figcaption><b>Interferência resolvida antes</b>Elétrica em laranja, estrutura em azul.</figcaption>
         </figure>
         <figure class="shot reveal">
-          <button class="shot-img fit" type="button" data-src="img/plugin-lista-quadros.jpg" data-alt="Quantitativo dos quadros gerado pelo plugin próprio, com fabricante e código de referência" aria-label="Ampliar: Quantitativo dos quadros gerado pelo plugin próprio, com fabricante e código de referência"><img alt="Quantitativo dos quadros gerado pelo plugin próprio, com fabricante e código de referência" loading="lazy" src="img/plugin-lista-quadros.jpg"/></button>
+          <button class="shot-img fit" type="button" data-src="img/plugin-lista-quadros.jpg" data-alt="Quantitativo dos quadros gerado pelo plugin próprio, com fabricante e código de referência" aria-label="Ampliar: Quantitativo dos quadros gerado pelo plugin próprio, com fabricante e código de referência"><img alt="Quantitativo dos quadros gerado pelo plugin próprio, com fabricante e código de referência" loading="lazy" src="img/plugin-lista-quadros.jpg" width="1600" height="1208" srcset="img/m/plugin-lista-quadros.jpg 800w, img/plugin-lista-quadros.jpg 1600w" sizes="(max-width:860px) 92vw, 560px"/></button>
           <figcaption><b>Quantitativo do modelo</b>A lista de material sai do mesmo modelo.</figcaption>
         </figure>
     </div>
     
+  </div>
+</section>
+
+<!-- revisão 28/11/2026: o anúncio do grupo "Projeto elétrico" também traz laudo e cita os outros projetos -->
+<section class="section paper" id="outros">
+  <div class="container">
+    <div class="split even">
+      <div class="reveal">
+        <h2>Outros projetos da obra</h2>
+        <p class="lead" style="color:var(--muted); margin-top:16px">Também fazemos o projeto estrutural, o hidrossanitário, o de incêndio e o SPDA. Contratados juntos, ficam no mesmo modelo e são conferidos entre si.</p>
+        <div class="cta-row"><a class="btn outline" href="projeto-estrutural-e-complementares-juiz-de-fora.html">Estrutural e complementares</a></div>
+      </div>
+      <div class="reveal">
+        <h2>Laudo da instalação existente</h2>
+        <p class="lead" style="color:var(--muted); margin-top:16px">Para imóvel pronto: inspeção dos quadros, circuitos, proteção e aterramento, com fotos e ART.</p>
+        <div class="cta-row"><a class="btn outline" href="laudo-eletrico.html">Laudo das instalações elétricas</a></div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -251,12 +287,17 @@
         <h2>Responsabilidade técnica</h2>
         <p class="lead" style="color:var(--muted); margin-top:16px">
           A MGX Engenharia e Soluções Integradas, de Juiz de Fora, faz projeto estrutural e complementares, inspeções e laudos.
-          O responsável técnico é o engenheiro eletricista Marcos Andrade Corrêa, que acompanha cada projeto e cada laudo, do
-          primeiro contato à entrega.
+          O quadro técnico reúne engenheiro eletricista e engenheiro civil, todos com registro no CREA.
         </p>
         <p style="color:var(--muted); font-size:15.5px">
-          Os projetos estrutural, de incêndio e hidrossanitário são feitos pelo corpo técnico da empresa, com ART do profissional
-          habilitado para cada disciplina. Quem responde no WhatsApp é a equipe que vai fazer o trabalho.
+          Cada projeto é assinado pelo profissional com atribuição para aquela disciplina, com ART própria:
+        </p>
+        <ul style="color:var(--muted); font-size:15.5px; margin:8px 0 0 18px; line-height:1.6">
+          <li><b>Elétrico, SPDA, telecom, laudos das instalações elétricas e a parte elétrica do projeto de incêndio</b> (iluminação de emergência, alarme e detecção): engenheiro eletricista Marcos Andrade Corrêa.</li>
+          <li><b>Estrutural, hidrossanitário e projeto de incêndio (PSCIP):</b> engenheiro civil do quadro técnico da empresa.</li>
+        </ul>
+        <p style="color:var(--muted); font-size:15.5px">
+          A coordenação e a compatibilização entre os projetos ficam com a MGX, no mesmo modelo, do primeiro contato à entrega.
         </p>
       </div>
       <aside class="rt reveal">
@@ -269,6 +310,7 @@
           <dt>Empresa</dt><dd>MGX Engenharia e Soluções Integradas LTDA</dd>
           <dt>CNPJ</dt><dd>47.670.234/0001-00</dd>
           <dt>CREA da empresa</dt><dd>0001834320</dd>
+          <dt>Quadro técnico</dt><dd>Engenheiro eletricista e engenheiro civil</dd>
         </dl>
         <p class="note" style="color:var(--muted-dark)">
           Projetos e laudos saem com a Anotação de Responsabilidade Técnica (ART) registrada no CREA, que qualquer
@@ -285,8 +327,8 @@
     <div class="contact-wrap reveal">
       <div>
         <div class="eyebrow" style="color:var(--brand)">Contato</div>
-        <h2 style="color:#fff">Vamos conversar sobre o seu projeto?</h2>
-        <p style="color:var(--muted-dark); font-size:16.5px; margin:12px 0 0">Mande pelo WhatsApp o bairro, o tipo de obra e a planta, se tiver. Respondemos com escopo, prazo e valor por escrito.</p>
+        <h2 style="color:#fff">Orçamento de projeto elétrico</h2>
+        <p style="color:var(--muted-dark); font-size:16.5px; margin:12px 0 0">Mande pelo WhatsApp o bairro, o tipo de obra e a planta, se tiver. O orçamento sai no mesmo dia, com escopo, prazo e valor por escrito.</p>
         <div class="cta-row">
           <a class="btn primary" href="https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20quero%20or%C3%A7amento%20de%20projeto%20el%C3%A9trico%20em%20Juiz%20de%20Fora." target="_blank" rel="noopener" onclick="return gtag_report_conversion('https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20quero%20or%C3%A7amento%20de%20projeto%20el%C3%A9trico%20em%20Juiz%20de%20Fora.');">Chamar no WhatsApp</a>
           <a class="btn ghost" href="tel:+5532984729995" onclick="return gtag_report_conversion('tel:+5532984729995');">Ligar</a>
@@ -300,10 +342,10 @@
           <span class="ci-ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span class="ci-txt"><small>E-mail</small><b class="js-mail-txt">contato@mgxengenhariasi.com.br</b></span>
         </a>
         <div class="contact-item" style="cursor:default">
-          <span class="ci-ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span class="ci-txt"><small>Escritório</small><b>Rua Visconde de Mauá, 620 · Juiz de Fora/MG</b></span>
+          <span class="ci-ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span class="ci-txt"><small>Escritório</small><b>Rua Visconde de Mauá, 620 · CEP 36015-260 · Juiz de Fora/MG</b></span>
         </div>
         <div class="contact-item" style="cursor:default">
-          <span class="ci-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="ci-txt"><small>Atendimento</small><b>Segunda a sexta, das 8h às 18h. Respondemos rápido, inclusive fora do horário.</b></span>
+          <span class="ci-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="ci-txt"><small>Atendimento</small><b>Segunda a sexta, das 8h às 18h.</b></span>
         </div>
       </div>
     </div>
@@ -315,10 +357,10 @@
   <div class="container">
     <div class="foot-grid">
       <div>
-        <img alt="MGX Engenharia e Soluções Integradas" loading="lazy" src="img/mgx-logo.png"/>
+        <img alt="MGX Engenharia e Soluções Integradas" loading="lazy" src="img/mgx-logo-rodape.png" width="256" height="90"/>
         <div style="color:rgba(255,255,255,.72)">MGX Engenharia e Soluções Integradas LTDA</div>
         <div style="margin-top:8px; font-size:13px">CNPJ 47.670.234/0001-00 · CREA-MG 0001834320</div>
-        <div style="font-size:13px">Rua Visconde de Mauá, 620 · Juiz de Fora/MG</div>
+        <div style="font-size:13px">Rua Visconde de Mauá, 620 · CEP 36015-260 · Juiz de Fora/MG</div>
         <div style="font-size:13px">Responsável técnico: Marcos Andrade Corrêa, CREA-MG 339105</div>
       </div>
       <div>
@@ -336,7 +378,9 @@
         <h2 class="foot-h">Contato</h2>
         <ul>
           <li><a href="portfolio.html">Portfólio em PDF</a></li>
-          <li><a href="tel:+5532984729995">(32) 98472-9995</a></li>
+          <li><a href="tel:+5532984729995" onclick="return gtag_report_conversion('tel:+5532984729995');">(32) 98472-9995</a></li>
+          <li><a href="https://www.instagram.com/mgxengenhariasi/" target="_blank" rel="noopener">Instagram @mgxengenhariasi</a></li>
+          <li><a href="https://www.linkedin.com/company/mgxengenhariasi" target="_blank" rel="noopener">LinkedIn</a></li>
           <li><a class="js-mail js-mail-txt" href="mailto:contato@mgxengenhariasi.com.br">contato@mgxengenhariasi.com.br</a></li>
           <li><a href="https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20quero%20or%C3%A7amento%20de%20projeto%20el%C3%A9trico%20em%20Juiz%20de%20Fora." target="_blank" rel="noopener" onclick="return gtag_report_conversion('https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20quero%20or%C3%A7amento%20de%20projeto%20el%C3%A9trico%20em%20Juiz%20de%20Fora.');">WhatsApp</a></li>
           <li>Segunda a sexta, das 8h às 18h</li>

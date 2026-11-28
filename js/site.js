@@ -65,7 +65,7 @@ document.addEventListener('click', function(e){
 (function(){
   const addr = 'contato' + '@' + 'mgxengenhariasi.com.br';
   document.querySelectorAll('.js-mail').forEach(function(a){ a.href = 'mailto:' + addr; });
-  document.querySelectorAll('.js-mail-txt').forEach(function(t){ t.textContent = addr; });
+  document.querySelectorAll('.js-mail-txt').forEach(function(t){ t.innerHTML = 'contato<wbr>@mgxengenhariasi.com.br'; }); /* revisão 28/11: quebra antes do @ no celular */
 })();
 
 var anoEl=document.getElementById('ano'); if(anoEl) anoEl.textContent = new Date().getFullYear();
@@ -103,27 +103,41 @@ var anoEl=document.getElementById('ano'); if(anoEl) anoEl.textContent = new Date
   window.addEventListener('load', onChange);
   sweep();
 })();
-
-/* Topo: vídeo do modelo em loop (só no computador, depois do carregamento). 28/11/2026, 2ª versão: sem painel de camadas */
+/* Topo: vídeo do modelo em loop (depois do carregamento; versão 720 no celular). 28/11/2026, 2ª versão: sem painel de camadas.
+   Botão de pausar/tocar (WCAG 2.2.2). Com "reduzir movimento" ligado no sistema, o vídeo não toca sozinho: aparece o botão "Ver animação". */
 (function(){
   var v = document.querySelector('.modelo-video');
   if(!v) return;
-  var reduz = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if(reduz) return;
-  var webm = v.getAttribute('data-webm'), mp4 = v.getAttribute('data-mp4');
+  // computador: versão 1280; celular/tablet: versão 720 (até 1 MB). Sempre só depois do carregamento.
   var computador = matchMedia('(min-width: 861px) and (hover: hover)').matches;
+  var webm = v.getAttribute(computador ? 'data-webm' : 'data-webm-720'), mp4 = v.getAttribute(computador ? 'data-mp4' : 'data-mp4-720');
   var economia = navigator.connection && navigator.connection.saveData;
-  if((!webm && !mp4) || !computador || economia) return;
+  if((!webm && !mp4) || economia) return;
+  var reduz = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var caixa = v.parentNode; if(getComputedStyle(caixa).position === 'static') caixa.style.position = 'relative';
+  var b = document.createElement('button');
+  b.type = 'button';
+  b.style.cssText = 'position:absolute;right:12px;bottom:12px;z-index:3;padding:8px 14px;font:600 13px/1 inherit;color:#141414;background:#FFC107;border:0;border-radius:2px;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.35)';
+  caixa.appendChild(b);
+  var ligado = false, pausado = false;
+  function rotulo(){ b.textContent = !ligado ? 'Ver animação' : (pausado ? 'Tocar animação' : 'Pausar animação'); b.setAttribute('aria-label', b.textContent); }
+  function toca(){ var r = v.play(); if(r && r.catch) r.catch(function(){}); }
   function liga(){
+    if(ligado) return; ligado = true;
     if(webm){ var s1 = document.createElement('source'); s1.src = webm; s1.type = 'video/webm'; v.appendChild(s1); }
     if(mp4){ var s2 = document.createElement('source'); s2.src = mp4; s2.type = 'video/mp4'; v.appendChild(s2); }
     v.addEventListener('playing', function(){ v.classList.add('on'); }, {once:true});
-    v.load();
-    var t = v.play(); if(t && t.catch) t.catch(function(){});
+    v.load(); toca(); rotulo();
     if('IntersectionObserver' in window){
-      new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ var r = v.play(); if(r && r.catch) r.catch(function(){}); } else v.pause(); }); }).observe(v);
+      new IntersectionObserver(function(es){ es.forEach(function(e){ if(pausado) return; if(e.isIntersecting) toca(); else v.pause(); }); }).observe(v);
     }
   }
+  b.addEventListener('click', function(){
+    if(!ligado){ liga(); return; }
+    pausado = !pausado; if(pausado) v.pause(); else toca(); rotulo();
+  });
+  rotulo();
+  if(reduz) return;
   if(document.readyState === 'complete') setTimeout(liga, 400);
   else window.addEventListener('load', function(){ setTimeout(liga, 400); });
 })();

@@ -12,8 +12,8 @@
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>AVCB e Projeto de Incêndio em Juiz de Fora | MGX Engenharia</title>
-<meta name="description" content="Projeto de incêndio e regularização do AVCB em Juiz de Fora, conforme as Instruções Técnicas do Corpo de Bombeiros de MG. Orçamento pelo WhatsApp."/>
+<title>AVCB, PSCIP e Projeto de Incêndio em Juiz de Fora | MGX</title>
+<meta name="description" content="Projeto de incêndio (PSCIP), AVCB, CLCB e renovação em Juiz de Fora, conforme as Instruções Técnicas do Corpo de Bombeiros de MG. Orçamento pelo WhatsApp."/>
 <meta name="theme-color" content="#141414"/>
 <link rel="canonical" href="https://www.mgxengenhariasi.com.br/avcb.html"/>
 <link rel="icon" type="image/png" href="img/mgx-icone.png"/>
@@ -21,15 +21,21 @@
 <meta property="og:type" content="website"/>
 <meta property="og:locale" content="pt_BR"/>
 <meta property="og:site_name" content="MGX Engenharia e Soluções Integradas"/>
-<meta property="og:title" content="AVCB e Projeto de Incêndio em Juiz de Fora | MGX Engenharia"/>
-<meta property="og:description" content="Projeto de incêndio e regularização do AVCB em Juiz de Fora, conforme as Instruções Técnicas do Corpo de Bombeiros de MG. Orçamento pelo WhatsApp."/>
+<meta property="og:title" content="AVCB, PSCIP e Projeto de Incêndio em Juiz de Fora | MGX"/>
+<meta property="og:description" content="Projeto de incêndio (PSCIP), AVCB, CLCB e renovação em Juiz de Fora, conforme as Instruções Técnicas do Corpo de Bombeiros de MG. Orçamento pelo WhatsApp."/>
 <meta property="og:url" content="https://www.mgxengenhariasi.com.br/avcb.html"/>
 <!-- TROCAR: imagem de compartilhamento 1200x630 feita no Canva (og-*.jpg) -->
-<meta property="og:image" content="https://www.mgxengenhariasi.com.br/img/exemplo-avcb-1.jpg"/>
+<meta property="og:image" content="https://www.mgxengenhariasi.com.br/img/og/exemplo-avcb-1.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
 <meta name="twitter:card" content="summary_large_image"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<!-- revisão 28/11/2026: fontes no próprio site (licença OFL), sem depender do Google Fonts; o título não "pula" ao carregar -->
+<link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin=""/>
+<link rel="preload" href="fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin=""/>
+<style>
+@font-face{font-family:'Archivo';font-style:normal;font-weight:700 800;font-display:swap;src:url(fonts/archivo-latin.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/ibm-plex-sans-latin.woff2) format('woff2')}
+</style>
 <link rel="stylesheet" href="css/site.css"/>
 <script>
 (function(){
@@ -38,7 +44,18 @@
   setTimeout(function(){ if(!window.__revealReady) document.documentElement.classList.remove('js'); }, 3000);
 })();
 </script>
-<script> function gtag_report_conversion(url) {   var callback = function () {     if (typeof(url) != 'undefined') {       window.location = url;     }   };   gtag('event', 'conversion', {       'send_to': 'AW-17968482592/zp1vCLGu0oEcEKCShfhC',       'event_callback': callback   });   return false; } </script>
+<script>
+/* Revisão 28/11/2026: o clique conta no Google Ads (conversão) e no GA4 (clique_whatsapp / clique_telefone) e o link abre
+   normalmente, em nova aba, mesmo com bloqueador de anúncios. */
+function gtag_report_conversion(url) {
+  try {
+    var tipo = String(url).indexOf('tel:') === 0 ? 'telefone' : 'whatsapp';
+    gtag('event', 'conversion', {'send_to': 'AW-17968482592/zp1vCLGu0oEcEKCShfhC', 'transport_type': 'beacon'});
+    gtag('event', 'clique_' + tipo, {'send_to': 'G-09XREDDNE5', 'pagina': location.pathname, 'transport_type': 'beacon'});
+  } catch (e) {}
+  return true;
+}
+</script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -55,6 +72,7 @@
    "streetAddress": "Rua Visconde de Mauá, 620",
    "addressLocality": "Juiz de Fora",
    "addressRegion": "MG",
+   "postalCode": "36015-260",
    "addressCountry": "BR"
   }
  },
@@ -73,7 +91,7 @@
     <div>MGX Engenharia e Soluções Integradas LTDA &nbsp;·&nbsp; CNPJ 47.670.234/0001-00</div>
     <div class="util-right">
       <span>Resp. técnico: <b>CREA-MG 339105</b></span>
-      <a href="tel:+5532984729995">(32) 98472-9995</a>
+      <a href="tel:+5532984729995" onclick="return gtag_report_conversion('tel:+5532984729995');">(32) 98472-9995</a>
     </div>
   </div>
 </div>
@@ -121,9 +139,9 @@
   <div class="container">
     <div class="hero-grid">
       <div>
-        <div class="kicker"><span class="dot"></span> Juiz de Fora e região · Instruções Técnicas do CBMMG</div>
+        <div class="kicker">Juiz de Fora e região · Instruções Técnicas do CBMMG</div>
         <h1>AVCB e projeto de incêndio em <em>Juiz de Fora</em>.</h1>
-        <p class="lead">Loja, prédio ou galpão sem AVCB trava alvará, seguro e funcionamento. Fazemos o levantamento, o projeto e as adequações, e acompanhamos o processo no Corpo de Bombeiros até sair o AVCB.</p>
+        <p class="lead">Loja, prédio ou galpão sem AVCB trava alvará, seguro e funcionamento. Fazemos o levantamento e o projeto, instalamos placas de sinalização, extintores e luminárias de emergência e acompanhamos o processo no Corpo de Bombeiros até sair o AVCB ou o CLCB.</p>
         <div class="cta-row">
           <a class="btn primary" href="https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20preciso%20de%20ajuda%20com%20o%20AVCB." target="_blank" rel="noopener" onclick="return gtag_report_conversion('https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20preciso%20de%20ajuda%20com%20o%20AVCB.');">Falar sobre o meu AVCB</a>
           <a class="btn ghost" href="#exemplos">Ver exemplos</a>
@@ -132,7 +150,7 @@
         <!-- TROCAR: pôr o link do Perfil da Empresa no Google na nota acima, quando o Marcos passar o link curto -->
       </div>
       <aside class="hero-photo land fitimg">
-        <img alt="Projeto de prevenção e combate a incêndio com plantas e legenda" fetchpriority="high" src="img/exemplo-avcb-1.jpg"/>
+        <img alt="Projeto de prevenção e combate a incêndio com plantas e legenda" fetchpriority="high" src="img/exemplo-avcb-1.jpg" width="1220" height="865" srcset="img/m/exemplo-avcb-1.jpg 800w, img/exemplo-avcb-1.jpg 1220w" sizes="(max-width:860px) 92vw, 560px"/>
         <div class="photo-chip"><b>Projeto de incêndio</b><span>Plantas, legenda e cálculo de população</span></div>
       </aside>
     </div>
@@ -149,9 +167,9 @@
     <div class="cards">
       <div class="card reveal"><h3>Obra nova, reforma ou ampliação</h3><p>Projeto de incêndio para regularizar no Corpo de Bombeiros. Conforme o tamanho e o uso do imóvel, o projeto passa por análise antes da obra ou é conferido direto na vistoria.</p></div>
       <div class="card reveal"><h3>Imóvel funcionando sem AVCB</h3><p>Levantamento no local, projeto e lista do que adequar. Em prédio antigo, a instrução técnica de edificações existentes (IT 40 do CBMMG) permite soluções alternativas, com laudo e ART.</p></div>
-      <div class="card reveal"><h3>AVCB vencendo</h3><p>O certificado vale 5 anos. A renovação é feita on-line, com laudo de que os sistemas funcionam e estão em manutenção, e ART. Se faltar algo, orientamos a adequação antes de renovar.</p></div>
+      <div class="card reveal"><h3>AVCB vencendo</h3><p>O AVCB e o CLCB valem 5 anos, desde que os sistemas continuem funcionando e em manutenção. A renovação é feita on-line, de preferência antes de vencer, com laudo de que os sistemas funcionam e estão em manutenção, e ART. Se faltar algo, orientamos a adequação antes de renovar.</p></div>
     </div>
-    <p class="note reveal">Imóveis de menor risco recebem o CLCB, que tem o mesmo valor do AVCB.</p>
+    <p class="note reveal">Em Minas Gerais, a regularização no Corpo de Bombeiros é feita pelo PSCIP, o Processo de Segurança Contra Incêndio e Pânico. Em outros estados, é comum o nome PPCI. Conforme o caso, o documento final é o AVCB ou o CLCB, que tem o mesmo valor.</p>
   </div>
 </section>
 
@@ -187,32 +205,32 @@
   <div class="container">
     <div class="section-title reveal">
       <div class="eyebrow">Exemplos de projeto</div>
-      <h2>Projeto que o Bombeiro aprova e a obra entende.</h2>
+      <h2>Exemplos de projeto de incêndio</h2>
       <p>Recortes de projetos de incêndio do nosso corpo técnico. Cada prancha traz o que a análise do CBMMG confere: rotas de fuga, sinalização, extintores, iluminação de emergência, alarme e, quando exigidos, hidrantes e chuveiros automáticos. Entregamos no formato que o CBMMG pede, com prancha própria e arquivo DWG. Em obras maiores, que precisam de compatibilização, o incêndio também é modelado no Revit com as outras disciplinas. Dados dos clientes omitidos.</p>
     </div>
     <div class="shots">
         <figure class="shot reveal">
-          <button class="shot-img fit" type="button" data-src="img/incendio-proj-planta-rotas.jpg" data-alt="Planta de clínica com setas de rota de fuga, placas de saída e extintor" aria-label="Ampliar: Planta de clínica com setas de rota de fuga, placas de saída e extintor"><img alt="Planta de clínica com setas de rota de fuga, placas de saída e extintor" loading="lazy" src="img/incendio-proj-planta-rotas.jpg"/></button>
+          <button class="shot-img fit" type="button" data-src="img/incendio-proj-planta-rotas.jpg" data-alt="Planta de clínica com setas de rota de fuga, placas de saída e extintor" aria-label="Ampliar: Planta de clínica com setas de rota de fuga, placas de saída e extintor"><img alt="Planta de clínica com setas de rota de fuga, placas de saída e extintor" loading="lazy" src="img/incendio-proj-planta-rotas.jpg" width="1600" height="1207" srcset="img/m/incendio-proj-planta-rotas.jpg 800w, img/incendio-proj-planta-rotas.jpg 1600w" sizes="(max-width:860px) 92vw, 560px"/></button>
           <figcaption><b>Clínica em sala comercial</b>Rotas de fuga, saída, sinalização e extintor marcados em planta.</figcaption>
         </figure>
         <figure class="shot reveal">
-          <button class="shot-img fit" type="button" data-src="img/incendio-proj-planta-escola.jpg" data-alt="Planta de pavimento de escola com escada protegida, alarme, extintores e sinalização" aria-label="Ampliar: Planta de pavimento de escola com escada protegida, alarme, extintores e sinalização"><img alt="Planta de pavimento de escola com escada protegida, alarme, extintores e sinalização" loading="lazy" src="img/incendio-proj-planta-escola.jpg"/></button>
+          <button class="shot-img fit" type="button" data-src="img/incendio-proj-planta-escola.jpg" data-alt="Planta de pavimento de escola com escada protegida, alarme, extintores e sinalização" aria-label="Ampliar: Planta de pavimento de escola com escada protegida, alarme, extintores e sinalização"><img alt="Planta de pavimento de escola com escada protegida, alarme, extintores e sinalização" loading="lazy" src="img/incendio-proj-planta-escola.jpg" width="1600" height="1375" srcset="img/m/incendio-proj-planta-escola.jpg 800w, img/incendio-proj-planta-escola.jpg 1600w" sizes="(max-width:860px) 92vw, 560px"/></button>
           <figcaption><b>Escola</b>Escada protegida, alarme com acionadores e sirenes, extintores e sinalização por pavimento.</figcaption>
         </figure>
         <figure class="shot reveal">
-          <button class="shot-img fit" type="button" data-src="img/incendio-proj-isometrico-hidrantes.jpg" data-alt="Isométrico da rede de hidrantes de um prédio com reservatórios e hidrantes por pavimento" aria-label="Ampliar: Isométrico da rede de hidrantes de um prédio com reservatórios e hidrantes por pavimento"><img alt="Isométrico da rede de hidrantes de um prédio com reservatórios e hidrantes por pavimento" loading="lazy" src="img/incendio-proj-isometrico-hidrantes.jpg"/></button>
+          <button class="shot-img fit" type="button" data-src="img/incendio-proj-isometrico-hidrantes.jpg" data-alt="Isométrico da rede de hidrantes de um prédio com reservatórios e hidrantes por pavimento" aria-label="Ampliar: Isométrico da rede de hidrantes de um prédio com reservatórios e hidrantes por pavimento"><img alt="Isométrico da rede de hidrantes de um prédio com reservatórios e hidrantes por pavimento" loading="lazy" src="img/incendio-proj-isometrico-hidrantes.jpg" width="1575" height="1600" srcset="img/m/incendio-proj-isometrico-hidrantes.jpg 800w, img/incendio-proj-isometrico-hidrantes.jpg 1575w" sizes="(max-width:860px) 92vw, 560px"/></button>
           <figcaption><b>Rede de hidrantes</b>Isométrico cotado, do reservatório ao hidrante de recalque, com o hidrante mais desfavorável identificado.</figcaption>
         </figure>
         <figure class="shot reveal">
-          <button class="shot-img fit" type="button" data-src="img/incendio-proj-bombas.jpg" data-alt="Detalhe 3D de reservatórios, bomba de incêndio e abrigo de hidrante" aria-label="Ampliar: Detalhe 3D de reservatórios, bomba de incêndio e abrigo de hidrante"><img alt="Detalhe 3D de reservatórios, bomba de incêndio e abrigo de hidrante" loading="lazy" src="img/incendio-proj-bombas.jpg"/></button>
+          <button class="shot-img fit" type="button" data-src="img/incendio-proj-bombas.jpg" data-alt="Detalhe 3D de reservatórios, bomba de incêndio e abrigo de hidrante" aria-label="Ampliar: Detalhe 3D de reservatórios, bomba de incêndio e abrigo de hidrante"><img alt="Detalhe 3D de reservatórios, bomba de incêndio e abrigo de hidrante" loading="lazy" src="img/incendio-proj-bombas.jpg" width="1600" height="855" srcset="img/m/incendio-proj-bombas.jpg 800w, img/incendio-proj-bombas.jpg 1600w" sizes="(max-width:860px) 92vw, 560px"/></button>
           <figcaption><b>Reserva e bombas</b>Reservatórios, bomba de incêndio e bomba jockey.</figcaption>
         </figure>
         <figure class="shot reveal">
-          <button class="shot-img fit" type="button" data-src="img/incendio-proj-sprinklers.jpg" data-alt="Planta com a rede de chuveiros automáticos de uma sala comercial" aria-label="Ampliar: Planta com a rede de chuveiros automáticos de uma sala comercial"><img alt="Planta com a rede de chuveiros automáticos de uma sala comercial" loading="lazy" src="img/incendio-proj-sprinklers.jpg"/></button>
+          <button class="shot-img fit" type="button" data-src="img/incendio-proj-sprinklers.jpg" data-alt="Planta com a rede de chuveiros automáticos de uma sala comercial" aria-label="Ampliar: Planta com a rede de chuveiros automáticos de uma sala comercial"><img alt="Planta com a rede de chuveiros automáticos de uma sala comercial" loading="lazy" src="img/incendio-proj-sprinklers.jpg" width="1600" height="1193" srcset="img/m/incendio-proj-sprinklers.jpg 800w, img/incendio-proj-sprinklers.jpg 1600w" sizes="(max-width:860px) 92vw, 560px"/></button>
           <figcaption><b>Chuveiros automáticos</b>Rede de sprinklers em sala comercial.</figcaption>
         </figure>
         <figure class="shot reveal">
-          <button class="shot-img fit" type="button" data-src="img/incendio-proj-sinalizacao.jpg" data-alt="Tabela de placas de sinalização de orientação e salvamento" aria-label="Ampliar: Tabela de placas de sinalização de orientação e salvamento"><img alt="Tabela de placas de sinalização de orientação e salvamento" loading="lazy" src="img/incendio-proj-sinalizacao.jpg"/></button>
+          <button class="shot-img fit" type="button" data-src="img/incendio-proj-sinalizacao.jpg" data-alt="Tabela de placas de sinalização de orientação e salvamento" aria-label="Ampliar: Tabela de placas de sinalização de orientação e salvamento"><img alt="Tabela de placas de sinalização de orientação e salvamento" loading="lazy" src="img/incendio-proj-sinalizacao.jpg" width="994" height="1264" srcset="img/m/incendio-proj-sinalizacao.jpg 800w, img/incendio-proj-sinalizacao.jpg 994w" sizes="(max-width:860px) 92vw, 560px"/></button>
           <figcaption><b>Sinalização</b>Tabela de placas de orientação e salvamento usada no projeto.</figcaption>
         </figure>
     </div>
@@ -261,12 +279,17 @@
         <h2>Responsabilidade técnica</h2>
         <p class="lead" style="color:var(--muted); margin-top:16px">
           A MGX Engenharia e Soluções Integradas, de Juiz de Fora, faz projeto estrutural e complementares, inspeções e laudos.
-          O responsável técnico é o engenheiro eletricista Marcos Andrade Corrêa, que acompanha cada projeto e cada laudo, do
-          primeiro contato à entrega.
+          O quadro técnico reúne engenheiro eletricista e engenheiro civil, todos com registro no CREA.
         </p>
         <p style="color:var(--muted); font-size:15.5px">
-          Os projetos estrutural, de incêndio e hidrossanitário são feitos pelo corpo técnico da empresa, com ART do profissional
-          habilitado para cada disciplina. Quem responde no WhatsApp é a equipe que vai fazer o trabalho.
+          Cada projeto é assinado pelo profissional com atribuição para aquela disciplina, com ART própria:
+        </p>
+        <ul style="color:var(--muted); font-size:15.5px; margin:8px 0 0 18px; line-height:1.6">
+          <li><b>Elétrico, SPDA, telecom, laudos das instalações elétricas e a parte elétrica do projeto de incêndio</b> (iluminação de emergência, alarme e detecção): engenheiro eletricista Marcos Andrade Corrêa.</li>
+          <li><b>Estrutural, hidrossanitário e projeto de incêndio (PSCIP):</b> engenheiro civil do quadro técnico da empresa.</li>
+        </ul>
+        <p style="color:var(--muted); font-size:15.5px">
+          A coordenação e a compatibilização entre os projetos ficam com a MGX, no mesmo modelo, do primeiro contato à entrega.
         </p>
       </div>
       <aside class="rt reveal">
@@ -279,6 +302,7 @@
           <dt>Empresa</dt><dd>MGX Engenharia e Soluções Integradas LTDA</dd>
           <dt>CNPJ</dt><dd>47.670.234/0001-00</dd>
           <dt>CREA da empresa</dt><dd>0001834320</dd>
+          <dt>Quadro técnico</dt><dd>Engenheiro eletricista e engenheiro civil</dd>
         </dl>
         <p class="note" style="color:var(--muted-dark)">
           Projetos e laudos saem com a Anotação de Responsabilidade Técnica (ART) registrada no CREA, que qualquer
@@ -295,8 +319,8 @@
     <div class="contact-wrap reveal">
       <div>
         <div class="eyebrow" style="color:var(--brand)">Contato</div>
-        <h2 style="color:#fff">Vamos regularizar o seu imóvel?</h2>
-        <p style="color:var(--muted-dark); font-size:16.5px; margin:12px 0 0">Mande pelo WhatsApp o endereço, o uso do imóvel e a área aproximada. Se já tiver AVCB ou projeto aprovado, mande também. Respondemos com escopo, prazo e valor por escrito.</p>
+        <h2 style="color:#fff">Orçamento de AVCB e projeto de incêndio</h2>
+        <p style="color:var(--muted-dark); font-size:16.5px; margin:12px 0 0">Mande pelo WhatsApp o endereço, o uso do imóvel e a área aproximada. Se já tiver AVCB ou projeto aprovado, mande também. O orçamento sai no mesmo dia, com escopo, prazo e valor por escrito.</p>
         <div class="cta-row">
           <a class="btn primary" href="https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20preciso%20de%20ajuda%20com%20o%20AVCB." target="_blank" rel="noopener" onclick="return gtag_report_conversion('https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20preciso%20de%20ajuda%20com%20o%20AVCB.');">Chamar no WhatsApp</a>
           <a class="btn ghost" href="tel:+5532984729995" onclick="return gtag_report_conversion('tel:+5532984729995');">Ligar</a>
@@ -310,10 +334,10 @@
           <span class="ci-ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span class="ci-txt"><small>E-mail</small><b class="js-mail-txt">contato@mgxengenhariasi.com.br</b></span>
         </a>
         <div class="contact-item" style="cursor:default">
-          <span class="ci-ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span class="ci-txt"><small>Escritório</small><b>Rua Visconde de Mauá, 620 · Juiz de Fora/MG</b></span>
+          <span class="ci-ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span class="ci-txt"><small>Escritório</small><b>Rua Visconde de Mauá, 620 · CEP 36015-260 · Juiz de Fora/MG</b></span>
         </div>
         <div class="contact-item" style="cursor:default">
-          <span class="ci-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="ci-txt"><small>Atendimento</small><b>Segunda a sexta, das 8h às 18h. Respondemos rápido, inclusive fora do horário.</b></span>
+          <span class="ci-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="ci-txt"><small>Atendimento</small><b>Segunda a sexta, das 8h às 18h.</b></span>
         </div>
       </div>
     </div>
@@ -325,10 +349,10 @@
   <div class="container">
     <div class="foot-grid">
       <div>
-        <img alt="MGX Engenharia e Soluções Integradas" loading="lazy" src="img/mgx-logo.png"/>
+        <img alt="MGX Engenharia e Soluções Integradas" loading="lazy" src="img/mgx-logo-rodape.png" width="256" height="90"/>
         <div style="color:rgba(255,255,255,.72)">MGX Engenharia e Soluções Integradas LTDA</div>
         <div style="margin-top:8px; font-size:13px">CNPJ 47.670.234/0001-00 · CREA-MG 0001834320</div>
-        <div style="font-size:13px">Rua Visconde de Mauá, 620 · Juiz de Fora/MG</div>
+        <div style="font-size:13px">Rua Visconde de Mauá, 620 · CEP 36015-260 · Juiz de Fora/MG</div>
         <div style="font-size:13px">Responsável técnico: Marcos Andrade Corrêa, CREA-MG 339105</div>
       </div>
       <div>
@@ -346,7 +370,9 @@
         <h2 class="foot-h">Contato</h2>
         <ul>
           <li><a href="portfolio.html">Portfólio em PDF</a></li>
-          <li><a href="tel:+5532984729995">(32) 98472-9995</a></li>
+          <li><a href="tel:+5532984729995" onclick="return gtag_report_conversion('tel:+5532984729995');">(32) 98472-9995</a></li>
+          <li><a href="https://www.instagram.com/mgxengenhariasi/" target="_blank" rel="noopener">Instagram @mgxengenhariasi</a></li>
+          <li><a href="https://www.linkedin.com/company/mgxengenhariasi" target="_blank" rel="noopener">LinkedIn</a></li>
           <li><a class="js-mail js-mail-txt" href="mailto:contato@mgxengenhariasi.com.br">contato@mgxengenhariasi.com.br</a></li>
           <li><a href="https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20preciso%20de%20ajuda%20com%20o%20AVCB." target="_blank" rel="noopener" onclick="return gtag_report_conversion('https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20preciso%20de%20ajuda%20com%20o%20AVCB.');">WhatsApp</a></li>
           <li>Segunda a sexta, das 8h às 18h</li>

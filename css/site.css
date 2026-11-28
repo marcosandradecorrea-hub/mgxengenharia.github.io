@@ -464,6 +464,41 @@ footer{background:#141414; color:rgba(255,255,255,.62); padding:48px 0 28px; bor
   .rating .sep{display:none}
 }
 
+/* revisão 28/11/2026: e-mail do contato não quebra no meio da palavra */
+.contact-item .js-mail-txt{overflow-wrap:normal; word-break:normal}
+
+/* ---------------- Degradê MGX nas seções escuras (pedido do Marcos, 28/11/2026; v2 "um pouco mais de degradê") ----------------
+   Computador: amarelo #FFC107 saindo do canto de cima à direita (atrás da imagem ou do vídeo, longe do texto) até o #141414,
+   ocupando cerca de 1/3 da faixa. Celular: faixa amarela embaixo da seção, abaixo do conteúdo.
+   Hachura fina só na parte amarela (lembra o corte de desenho técnico).
+   TROCAR A VARIAÇÃO: mude a linha --fundo-amarelo para var(--fundo-amarelo-radial) ou var(--fundo-amarelo-diagonal). */
+html{
+  --fundo-amarelo-radial: radial-gradient(62% 95% at 100% 0, rgba(255,193,7,.95) 0, rgba(255,193,7,.62) 22%, rgba(255,193,7,.28) 48%, rgba(255,193,7,.08) 74%, rgba(255,193,7,0) 100%);
+  --fundo-amarelo-diagonal: linear-gradient(225deg, rgba(255,193,7,.95) 0, rgba(255,193,7,.55) 14%, rgba(255,193,7,.20) 28%, rgba(255,193,7,0) 42%);
+  --fundo-amarelo: var(--fundo-amarelo-radial);
+}
+html header.dark, html section.dark{background:var(--fundo-amarelo), #141414}
+html header.dark::after, html section.dark::after{
+  content:""; position:absolute; inset:0; z-index:0; pointer-events:none;
+  background:repeating-linear-gradient(135deg, rgba(20,20,20,.20) 0 1px, transparent 1px 12px);
+  -webkit-mask-image:var(--fundo-amarelo); mask-image:var(--fundo-amarelo);
+}
+/* seção com a imagem à esquerda e o texto à direita (compatibilização da inicial): o amarelo sai do canto de cima à esquerda */
+@media (min-width:861px){
+  html section.dark:has(> .container.compat){--fundo-amarelo: radial-gradient(62% 95% at 0 0, rgba(255,193,7,.95) 0, rgba(255,193,7,.62) 22%, rgba(255,193,7,.28) 48%, rgba(255,193,7,.08) 74%, rgba(255,193,7,0) 100%)}
+}
+/* a janela do vídeo e as imagens sobre o amarelo ganham um filete, para não parecer recorte */
+html .dark .modelo-tela{outline:1px solid rgba(255,255,255,.14)}
+@media (max-width:860px){
+  html{
+    --fundo-amarelo-radial: linear-gradient(0deg, rgba(255,193,7,.92) 0, rgba(255,193,7,.55) 26px, rgba(255,193,7,.20) 60px, rgba(255,193,7,0) 96px);
+    --fundo-amarelo-diagonal: linear-gradient(10deg, rgba(255,193,7,.92) 0, rgba(255,193,7,.50) 30px, rgba(255,193,7,.16) 66px, rgba(255,193,7,0) 100px);
+  }
+  /* espaço para a faixa ficar abaixo do conteúdo */
+  html section.dark{padding-bottom:110px}
+  html header.dark, html section.dark.hero{padding-bottom:56px}
+}
+
 /* ---------------- Topo novo: modelo BIM + sistema visual 2 (28/11/2026, 2ª versão) ----------------
    Pedido do Marcos: tirar a "cara de site gerado" e deixar com acabamento de escritório de engenharia.
    - cores do padrão novo (#141414 / #FFC107); títulos em Archivo (próxima da Arial Black do timbrado), texto em IBM Plex Sans
@@ -619,7 +654,6 @@ h3{font-weight:700; letter-spacing:-.01em}
   .est-imgs figure:first-child{grid-row:auto}
   .est-imgs figure:first-child button{aspect-ratio:4/3; height:auto}
   .ferr{grid-template-columns:1fr 1fr}
-  .modelo-video{display:none}
   .proj-body dl{grid-template-columns:1fr; gap:2px}
   .proj-body dd{margin-bottom:8px}
 }
