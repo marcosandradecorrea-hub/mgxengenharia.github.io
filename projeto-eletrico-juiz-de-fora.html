@@ -143,15 +143,15 @@ function gtag_report_conversion(url) {
         <p class="lead">Casa, loja ou prédio em JF e região. Fazemos o projeto no Revit, compatibilizado com a estrutura, e, quando contratado, o pedido de carga na CEMIG.</p>
         <div class="cta-row">
           <a class="btn primary" href="https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20quero%20or%C3%A7amento%20de%20projeto%20el%C3%A9trico%20em%20Juiz%20de%20Fora." target="_blank" rel="noopener" onclick="return gtag_report_conversion('https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20quero%20or%C3%A7amento%20de%20projeto%20el%C3%A9trico%20em%20Juiz%20de%20Fora.');">Orçamento pelo WhatsApp</a>
-          <a class="btn ghost" href="#entrega">Ver exemplos</a>
+          <a class="btn ghost" href="#pecas">Ver exemplos</a>
         </div>
         <ul class="fatos" aria-label="Dados da empresa">
           <li><b>5,0 no Google</b>&nbsp;(8 avaliações)</li><li>ART em todo projeto e laudo</li><li>CREA-MG 339105</li>
         </ul>
       </div>
       <figure class="hero-fig">
-        <div class="hero-photo land"><img alt="Maquete de residência cortada no térreo, com pontos elétricos, hidráulica e telecom" fetchpriority="high" src="img/residencia-maquete.jpg" width="1600" height="1039" srcset="img/m/residencia-maquete.jpg 800w, img/residencia-maquete.jpg 1600w" sizes="(max-width:860px) 92vw, 560px"/></div>
-        <figcaption>Projeto em 3D. Residência com todas as instalações.</figcaption>
+        <div class="hero-photo land"><img alt="Instalação elétrica de residência modelada no Revit dentro da estrutura de concreto" fetchpriority="high" src="img/bim-eletrico-na-estrutura.jpg" width="1600" height="1355" srcset="img/m/bim-eletrico-na-estrutura.jpg 800w, img/bim-eletrico-na-estrutura.jpg 1600w" sizes="(max-width:860px) 92vw, 560px"/></div>
+        <figcaption>Modelo 3D. Instalação elétrica de uma residência dentro da estrutura de concreto.</figcaption>
       </figure>
     </div>
   </div>
@@ -176,26 +176,57 @@ function gtag_report_conversion(url) {
         <p class="smallprint">Entrega em PDF e em pranchas impressas. DWG quando solicitado.</p>
       </div>
       <div class="reveal">
-        <figure class="shot reveal">
-          <button class="shot-img" type="button" data-src="img/bim-corte-laje.jpg" data-alt="Corte 3D na laje com eletrodutos e caixas" aria-label="Ampliar: Corte 3D na laje com eletrodutos e caixas"><img alt="Corte 3D na laje com eletrodutos e caixas" loading="lazy" src="img/bim-corte-laje.jpg" width="1600" height="1094" srcset="img/m/bim-corte-laje.jpg 800w, img/bim-corte-laje.jpg 1600w" sizes="(max-width:860px) 92vw, 560px"/></button>
-          <figcaption><b>Corte na laje</b>Eletrodutos e caixas no lugar certo antes da concretagem.</figcaption>
-        </figure>
+        <p class="lead" style="color:var(--muted); margin-top:0">Todas as peças saem do mesmo modelo no Revit, com o template e o plugin desenvolvidos para uso próprio. Planta, diagramas e quadro de cargas sempre batem entre si.</p>
       </div>
     </div>
-    <div class="shots two" style="margin-top:20px">
+  </div>
+</section>
+
+<!-- 28/11/2026, Marcos: mostrar o que é do projeto elétrico (planta, unifilar, multifilar, quadro de cargas, padrão CEMIG, detalhes, modelo) -->
+<section class="section white" id="pecas">
+  <div class="container">
+    <div class="section-title reveal">
+      <h2>O projeto, peça por peça</h2>
+      <p>Trechos de projetos feitos no nosso template. Toque na imagem para ampliar.</p>
+    </div>
+    <div class="shots pecas">
         <figure class="shot reveal">
-          <button class="shot-img fit" type="button" data-src="img/plugin-quadro-cargas.jpg" data-alt="Quadro de cargas gerado no template próprio, com demanda pelos fatores da CEMIG" aria-label="Ampliar: Quadro de cargas gerado no template próprio, com demanda pelos fatores da CEMIG"><img alt="Quadro de cargas gerado no template próprio, com demanda pelos fatores da CEMIG" loading="lazy" src="img/plugin-quadro-cargas.jpg" width="1600" height="1009" srcset="img/m/plugin-quadro-cargas.jpg 800w, img/plugin-quadro-cargas.jpg 1600w" sizes="(max-width:860px) 92vw, 560px"/></button>
-          <figcaption><b>Quadro de cargas</b>Com a demanda pelos fatores da CEMIG.</figcaption>
+          <button class="shot-img fit" type="button" data-src="img/eletrico-planta.jpg" data-alt="Trecho de planta elétrica com eletrodutos, circuitos numerados e fiação etiquetada" aria-label="Ampliar: Trecho de planta elétrica com eletrodutos, circuitos numerados e fiação etiquetada"><img alt="Trecho de planta elétrica com eletrodutos, circuitos numerados e fiação etiquetada" loading="lazy" src="img/eletrico-planta.jpg" width="1600" height="1200" srcset="img/m/eletrico-planta.jpg 800w, img/eletrico-planta.jpg 1600w" sizes="(max-width:860px) 92vw, 560px"/></button>
+          <figcaption><b>Planta de pontos e circuitos</b>Eletrodutos, circuitos numerados e fiação etiquetada.</figcaption>
         </figure>
         <figure class="shot reveal">
-          <button class="shot-img fit" type="button" data-src="img/plugin-unifilar.jpg" data-alt="Diagrama unifilar gerado pelo plugin" aria-label="Ampliar: Diagrama unifilar gerado pelo plugin"><img alt="Diagrama unifilar gerado pelo plugin" loading="lazy" src="img/plugin-unifilar.jpg" width="1600" height="759" srcset="img/m/plugin-unifilar.jpg 800w, img/plugin-unifilar.jpg 1600w" sizes="(max-width:860px) 92vw, 560px"/></button>
-          <figcaption><b>Diagrama unifilar</b>Gerado dos circuitos do modelo.</figcaption>
+          <button class="shot-img fit" type="button" data-src="img/eletrico-unifilar.jpg" data-alt="Diagrama unifilar de quadro de distribuição com DR, DPS e circuitos" aria-label="Ampliar: Diagrama unifilar de quadro de distribuição com DR, DPS e circuitos"><img alt="Diagrama unifilar de quadro de distribuição com DR, DPS e circuitos" loading="lazy" src="img/eletrico-unifilar.jpg" width="1600" height="1401" srcset="img/m/eletrico-unifilar.jpg 800w, img/eletrico-unifilar.jpg 1600w" sizes="(max-width:860px) 92vw, 560px"/></button>
+          <figcaption><b>Diagrama unifilar</b>Disjuntor geral, DR, DPS e cada circuito com seção do cabo.</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <button class="shot-img fit" type="button" data-src="img/eletrico-trifilar.jpg" data-alt="Diagrama multifilar com fases, neutro e terra de cada circuito" aria-label="Ampliar: Diagrama multifilar com fases, neutro e terra de cada circuito"><img alt="Diagrama multifilar com fases, neutro e terra de cada circuito" loading="lazy" src="img/eletrico-trifilar.jpg" width="1600" height="1298" srcset="img/m/eletrico-trifilar.jpg 800w, img/eletrico-trifilar.jpg 1600w" sizes="(max-width:860px) 92vw, 560px"/></button>
+          <figcaption><b>Diagrama multifilar</b>Fases, neutro e terra de cada circuito até as barras.</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <button class="shot-img fit" type="button" data-src="img/eletrico-quadro-cargas.jpg" data-alt="Quadro de cargas com potência por circuito e cálculo de demanda" aria-label="Ampliar: Quadro de cargas com potência por circuito e cálculo de demanda"><img alt="Quadro de cargas com potência por circuito e cálculo de demanda" loading="lazy" src="img/eletrico-quadro-cargas.jpg" width="1600" height="1362" srcset="img/m/eletrico-quadro-cargas.jpg 800w, img/eletrico-quadro-cargas.jpg 1600w" sizes="(max-width:860px) 92vw, 560px"/></button>
+          <figcaption><b>Quadro de cargas</b>Potência por circuito e demanda pelos fatores da CEMIG.</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <button class="shot-img fit" type="button" data-src="img/eletrico-padrao-cemig.jpg" data-alt="Detalhe do padrão de entrada CEMIG em mureta, com caixa de medição e notas da ND 5.1" aria-label="Ampliar: Detalhe do padrão de entrada CEMIG em mureta, com caixa de medição e notas da ND 5.1"><img alt="Detalhe do padrão de entrada CEMIG em mureta, com caixa de medição e notas da ND 5.1" loading="lazy" src="img/eletrico-padrao-cemig.jpg" width="1140" height="1600" srcset="img/m/eletrico-padrao-cemig.jpg 800w, img/eletrico-padrao-cemig.jpg 1140w" sizes="(max-width:860px) 92vw, 560px"/></button>
+          <figcaption><b>Padrão de entrada CEMIG</b>Mureta, caixa de medição e poste, com as notas da ND 5.1.</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <button class="shot-img fit" type="button" data-src="img/eletrico-det-quadro.jpg" data-alt="Detalhe de montagem de quadro de embutir com cotas" aria-label="Ampliar: Detalhe de montagem de quadro de embutir com cotas"><img alt="Detalhe de montagem de quadro de embutir com cotas" loading="lazy" src="img/eletrico-det-quadro.jpg" width="764" height="803" srcset="img/m/eletrico-det-quadro.jpg 800w, img/eletrico-det-quadro.jpg 764w" sizes="(max-width:860px) 92vw, 560px"/></button>
+          <figcaption><b>Detalhe de montagem</b>Quadro de embutir: alturas e entrada dos eletrodutos.</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <button class="shot-img fit" type="button" data-src="img/eletrico-det-bep.jpg" data-alt="Esquema de ligação do barramento de equipotencialização principal" aria-label="Ampliar: Esquema de ligação do barramento de equipotencialização principal"><img alt="Esquema de ligação do barramento de equipotencialização principal" loading="lazy" src="img/eletrico-det-bep.jpg" width="757" height="577"/></button>
+          <figcaption><b>Equipotencialização</b>Ligações ao barramento de equipotencialização principal.</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <button class="shot-img fit" type="button" data-src="img/eletrico-modelo-3d.jpg" data-alt="Modelo 3D da instalação elétrica sobre a estrutura esmaecida" aria-label="Ampliar: Modelo 3D da instalação elétrica sobre a estrutura esmaecida"><img alt="Modelo 3D da instalação elétrica sobre a estrutura esmaecida" loading="lazy" src="img/eletrico-modelo-3d.jpg" width="1600" height="952" srcset="img/m/eletrico-modelo-3d.jpg 800w, img/eletrico-modelo-3d.jpg 1600w" sizes="(max-width:860px) 92vw, 560px"/></button>
+          <figcaption><b>Modelo 3D</b>Eletrodutos, perfilados e quadros sobre a estrutura.</figcaption>
         </figure>
     </div>
   </div>
 </section>
 
-<section class="section white" id="cemig">
+<section class="section paper" id="cemig">
   <div class="container">
     <div class="split even">
       <div class="reveal">
@@ -210,7 +241,10 @@ function gtag_report_conversion(url) {
         <div class="cta-row"><a class="btn dark" href="https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20quero%20or%C3%A7amento%20de%20projeto%20el%C3%A9trico%20em%20Juiz%20de%20Fora." target="_blank" rel="noopener" onclick="return gtag_report_conversion('https://wa.me/5532984729995?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20MGX%20e%20quero%20or%C3%A7amento%20de%20projeto%20el%C3%A9trico%20em%20Juiz%20de%20Fora.');">Falar sobre o meu pedido</a></div>
       </div>
       <div class="reveal">
-        <div class="figure" style="aspect-ratio:4/3"><img alt="Levantamento em campo de edificação com estação total" loading="lazy" src="img/campo-estacao-total-edificacao.jpg" data-src="img/campo-estacao-total-edificacao.jpg" data-alt="Levantamento em campo de edificação com estação total"/></div>
+        <figure class="shot reveal">
+          <button class="shot-img fit" type="button" data-src="img/eletrico-cemig-caixa.jpg" data-alt="Detalhe da caixa de medição do padrão de entrada CEMIG, vista frontal com cotas" aria-label="Ampliar: Detalhe da caixa de medição do padrão de entrada CEMIG, vista frontal com cotas"><img alt="Detalhe da caixa de medição do padrão de entrada CEMIG, vista frontal com cotas" loading="lazy" src="img/eletrico-cemig-caixa.jpg" width="1600" height="1538" srcset="img/m/eletrico-cemig-caixa.jpg 800w, img/eletrico-cemig-caixa.jpg 1600w" sizes="(max-width:860px) 92vw, 560px"/></button>
+          <figcaption><b>Caixa de medição</b>Detalhe do padrão com alturas e notas da ND 5.1.</figcaption>
+        </figure>
       </div>
     </div>
   </div>

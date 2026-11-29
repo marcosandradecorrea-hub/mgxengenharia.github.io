@@ -567,6 +567,10 @@ html .dark .modelo-tela{outline:1px solid rgba(255,255,255,.14)}
   .int .casos li{grid-template-columns:1fr}
   .int .passo p{font-size:14px}
 }
+/* peças do projeto elétrico (28/11/2026): 4 por linha no computador; no celular uma por linha, para ler o desenho */
+.int .shots.pecas{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1040px){ .int .shots.pecas{grid-template-columns:1fr 1fr} }
+@media (max-width:620px){ .int .shots.pecas{grid-template-columns:1fr; gap:22px} .int .shots.pecas .shot-img{aspect-ratio:4/3} }
 
 /* ---------------- Topo novo: modelo BIM + sistema visual 2 (28/11/2026, 2ª versão) ----------------
    Pedido do Marcos: tirar a "cara de site gerado" e deixar com acabamento de escritório de engenharia.
