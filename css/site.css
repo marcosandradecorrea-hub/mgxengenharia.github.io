@@ -499,6 +499,75 @@ html .dark .modelo-tela{outline:1px solid rgba(255,255,255,.14)}
   html header.dark, html section.dark.hero{padding-bottom:56px}
 }
 
+/* ---------------- Páginas internas v2 (SPDA, AVCB, elétrico JF, laudo, BIM), 28/11/2026 ----------------
+   Mesmo acabamento da página inicial: listas com filete no lugar de cartões, figuras sem caixa, sem selo sobre a foto.
+   No celular: galerias em 2 colunas e a Responsabilidade técnica completa só no computador (no celular, resumo com link).
+   Fica ANTES do bloco "Topo novo" para o rodar_previa_topo.py preservar. Escopo: main.int (só essas 5 páginas). */
+.hero-fig{margin:0}
+.hero-fig figcaption{font-size:13px; color:#8F8F8A; padding:10px 0 0; border-top:1px solid rgba(255,255,255,.1); margin-top:4px}
+.int .hero-photo{border:1px solid rgba(255,255,255,.14)}
+.int .fatos{margin-top:26px}
+.int .section-title{margin-bottom:26px}
+
+/* figuras sem cartão: imagem com filete e legenda embaixo */
+.int .shot{background:none; border:0; border-radius:0; overflow:visible}
+.int .shot .shot-img{border:1px solid var(--line)}
+.int .dark .shot{background:none}
+.int .dark .shot .shot-img{border-color:rgba(255,255,255,.14)}
+.int .shot figcaption{padding:9px 0 0; font-size:14px}
+.int .shot figcaption b{font-size:15.5px; font-weight:700}
+.int .figure{border-radius:0}
+
+/* listas de entrega: filete, sem marcador quadrado */
+.int .deliver{gap:0; margin-top:18px; border-top:1px solid var(--text)}
+.int .deliver li{padding:11px 0; border-bottom:1px solid var(--line)}
+.int .deliver li::before{display:none}
+.int .dark .deliver{border-top-color:rgba(255,255,255,.5)}
+.int .dark .deliver li{border-bottom-color:rgba(255,255,255,.12)}
+
+/* destaque (DPS, normas): só o filete amarelo à esquerda */
+.int .callout{background:none; border:0; border-left:3px solid var(--brand); border-radius:0; padding:4px 0 4px clamp(18px,2.4vw,26px)}
+.int .panel{background:none; border:0; padding:0}
+.int .note{font-size:14.5px}
+
+/* casos do AVCB e passos de 3 */
+.int .casos li{grid-template-columns:minmax(0,15em) 1fr}
+.passos.tres{grid-template-columns:repeat(3,1fr)}
+.int .passos{margin-bottom:6px}
+
+/* fotos de execução: legenda sem rótulo */
+.int .field figcaption{font-size:13px}
+
+/* resumo de quem assina (só celular) */
+.assina-curto{margin-top:26px; padding-top:16px; border-top:1px solid var(--text)}
+.assina-curto h3{font-size:16.5px; margin:0 0 6px}
+.assina-curto p{margin:0; font-size:14.5px; color:var(--muted); line-height:1.55}
+.assina-curto a{display:inline-block; margin-top:10px; font-weight:600; font-size:15px; color:var(--text); text-decoration-color:var(--brand); text-decoration-thickness:3px; text-underline-offset:4px}
+@media (min-width:861px){ .so-cel{display:none} }
+@media (max-width:860px){
+  .rt-pc{display:none}
+  .int .shots.four,.int .shots{grid-template-columns:1fr 1fr; gap:14px 12px}
+  .int .shots .shot:only-child{grid-column:1 / -1}
+  .int .shot figcaption{font-size:13px; line-height:1.4}
+  .int .shot figcaption b{font-size:14px}
+  .int .split .shots.two[style*="1fr"]{grid-template-columns:1fr}
+  .int .section{padding-top:52px; padding-bottom:52px}
+  .int section.dark{padding-bottom:110px}
+  .int .split{gap:28px}
+  /* imagem igual à do topo (SPDA de galpão, prancha do AVCB): no celular, sai a repetição */
+  .int #projeto .reveal:has(> .shot), .int #projeto aside.panel{display:none}
+  /* fotos de execução do AVCB em 2 x 2 */
+  .int .field{grid-template-columns:1fr 1fr; grid-auto-rows:170px; gap:10px}
+  .int .field .tall,.int .field .wide{grid-row:auto; grid-column:auto}
+  .int .field figcaption{font-size:12px; padding:8px 10px}
+}
+@media (max-width:1040px){ .passos.tres{grid-template-columns:1fr 1fr} .passos.tres .passo:nth-child(3){padding-left:0; border-left:0} }
+@media (max-width:620px){
+  .passos.tres{grid-template-columns:1fr}
+  .int .casos li{grid-template-columns:1fr}
+  .int .passo p{font-size:14px}
+}
+
 /* ---------------- Topo novo: modelo BIM + sistema visual 2 (28/11/2026, 2ª versão) ----------------
    Pedido do Marcos: tirar a "cara de site gerado" e deixar com acabamento de escritório de engenharia.
    - cores do padrão novo (#141414 / #FFC107); títulos em Archivo (próxima da Arial Black do timbrado), texto em IBM Plex Sans
