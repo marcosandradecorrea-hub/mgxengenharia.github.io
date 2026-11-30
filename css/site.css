@@ -499,6 +499,47 @@ html .dark .modelo-tela{outline:1px solid rgba(255,255,255,.14)}
   html header.dark, html section.dark.hero{padding-bottom:56px}
 }
 
+/* ---------------- Caminho para o Instagram (30/11/2026) ----------------
+   Ícone no topo (à direita do botão do WhatsApp; no celular, ao lado do menu), ícones do rodapé e chamada no corpo
+   (função insta() do comum.py). SVG inline, sem widget nem feed. Cores originais das marcas (ajuste do Marcos, 30/11).
+   Fica ANTES do bloco "Páginas internas v2" para os outros scripts de CSS preservarem. Aplicado por aplicar_instagram_css.py. */
+.ig-badge,.li-badge{display:inline-grid; place-items:center; flex:none; color:#fff}
+.ig-badge{background:radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%)}
+.li-badge{background:#0A66C2}
+.ig-badge svg,.li-badge svg{display:block}
+.ig-badge.pq,.li-badge.pq{width:22px; height:22px; border-radius:6px}
+.ig-badge.pq svg{width:15px; height:15px}
+.li-badge.pq svg{width:14px; height:14px}
+.ig-badge.md{width:44px; height:44px; border-radius:12px}
+.ig-badge.md svg{width:26px; height:26px}
+.ig-badge.rd{width:38px; height:38px; border-radius:50%}
+.ig-badge.rd svg{width:21px; height:21px}
+/* topo */
+.topbar-in .nav{margin-left:auto}
+.topo-acoes{display:flex; align-items:center; gap:10px; flex:none}
+.topo-ig{display:inline-flex; border-radius:50%; text-decoration:none; transition:opacity .18s}
+.topo-ig:hover{opacity:.85}
+.topo-ig:focus-visible{outline:2px solid #FFC107; outline-offset:3px}
+@media (min-width:861px) and (max-width:1100px){ .nav a{padding:8px 8px} .nav .nav-cta{margin-left:6px; padding:10px 14px} }
+/* rodapé */
+.foot-rede{display:inline-flex; align-items:center; gap:9px}
+/* chamada no corpo */
+.ig-linha{display:flex; align-items:center; gap:16px; margin-top:34px; padding-top:22px; border-top:1px solid var(--line)}
+.ig-linha p{margin:0; flex:1; color:var(--muted); font-size:15.5px; line-height:1.5}
+.ig-linha p b{color:var(--text); font-weight:700; margin-right:4px}
+.ig-btn{background:#141414; color:#FFC107; white-space:nowrap}
+.ig-btn:hover{background:#000; color:#FFD54F}
+.dark .ig-linha{border-top-color:rgba(255,255,255,.12)}
+.dark .ig-linha p{color:rgba(255,255,255,.66)}
+.dark .ig-linha p b{color:#fff}
+.dark .ig-btn{background:transparent; border-color:#FFC107; color:#FFC107}
+.dark .ig-btn:hover{background:#FFC107; color:#141414}
+@media (max-width:620px){
+  .ig-linha{flex-wrap:wrap; gap:12px 14px}
+  .ig-linha p{flex:1 1 calc(100% - 60px); font-size:15px}
+  .ig-btn{width:100%}
+}
+
 /* ---------------- Páginas internas v2 (SPDA, AVCB, elétrico JF, laudo, BIM), 28/11/2026 ----------------
    Mesmo acabamento da página inicial: listas com filete no lugar de cartões, figuras sem caixa, sem selo sobre a foto.
    No celular: galerias em 2 colunas e a Responsabilidade técnica completa só no computador (no celular, resumo com link).
